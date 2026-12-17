@@ -1,0 +1,46 @@
+# Bloqueia listagem de diretórios
+Options -Indexes
+DirectoryIndex index.html
+
+# Protege arquivos de configuração, ocultos e scripts internos contra acesso web
+<FilesMatch "(^\.|\.(sql|ps1|bak|log)$|env\.local\.example\.php$|env\.local\.php$)">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Compressão Gzip (mod_deflate)
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css
+    AddOutputFilterByType DEFLATE application/javascript application/x-javascript text/javascript
+    AddOutputFilterByType DEFLATE application/json image/svg+xml
+</IfModule>
+
+# Cache HTTP para ativos estáticos
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 30 days"
+    ExpiresByType application/javascript "access plus 30 days"
+    ExpiresByType text/javascript "access plus 30 days"
+    ExpiresByType image/png "access plus 60 days"
+    ExpiresByType image/jpeg "access plus 60 days"
+    ExpiresByType image/webp "access plus 60 days"
+    ExpiresByType image/svg+xml "access plus 60 days"
+    ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+<IfModule mod_headers.c>
+    <FilesMatch "\.(css|js|png|jpg|jpeg|webp|svg|woff2)$">
+        Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+    <FilesMatch "\.(html|php)$">
+        Header set Cache-Control "no-cache, must-revalidate"
+    </FilesMatch>
+</IfModule>
+
+# Redireciona favoritos antigos do sistema SaaS para o subdomínio oficial app.leadry.com.br
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    RewriteCond %{HTTP_HOST} ^(www\.)?leadry\.com\.br$ [NC]
+    RewriteRule ^(login|dashboard)\.html$ https://app.leadry.com.br/$1.html [R=301,L,QSA]
+</IfModule>

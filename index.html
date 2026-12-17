@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light only">
+  <title>Leadry — CRM, Orçamentos, Pedidos, Estoque e Financeiro em Total Sintonia</title>
+  <meta name="description" content="Sistema comercial completo para vendas consultivas, operações sob encomenda e comércio: Funil CRM Kanban, Orçamentos em PDF, Estoque automático, Financeiro, Extensão WhatsApp Web, Agenda e Pós-Venda NPS.">
+  <meta name="keywords" content="CRM, gestão de pedidos, controle de estoque, orçamento PDF, WhatsApp CRM, móveis planejados, comércio, vendas consultivas, SaaS, Leadry">
+  <meta name="theme-color" content="#059669">
+  <link rel="canonical" href="https://www.leadry.com.br/">
+
+  <!-- Open Graph / WhatsApp & Redes Sociais -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Leadry">
+  <meta property="og:url" content="https://www.leadry.com.br/">
+  <meta property="og:title" content="Leadry — Seus clientes, pedidos e estoque em total sintonia">
+  <meta property="og:description" content="CRM Kanban, propostas em PDF com sua marca, baixa automática de estoque, fluxo de caixa, comissões e extensão para WhatsApp Web em uma única plataforma.">
+  <meta property="og:image" content="https://www.leadry.com.br/assets/img/logo-leadry.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Leadry — CRM, Pedidos, Estoque e Financeiro">
+  <meta name="twitter:description" content="Organize suas vendas do primeiro contato no WhatsApp até a entrega e pós-venda NPS.">
+  <meta name="twitter:image" content="https://www.leadry.com.br/assets/img/logo-leadry.png">
+
+  <!-- Favicon Oficial -->
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+
+  <!-- Estilos da Landing Page -->
+  <link rel="stylesheet" href="assets/css/landing.css?v=1.12.2">
+
+  <!-- Dados Estruturados (SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Leadry",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "url": "https://www.leadry.com.br/",
+    "description": "Plataforma SaaS de CRM, gestão de orçamentos e pedidos, controle de estoque transacional, financeiro e integração com WhatsApp Web.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Leadry",
+      "url": "https://www.leadry.com.br/",
+      "email": "contato@leadry.com.br",
+      "telephone": "+55-16-99618-9596"
+    }
+  }
+  </script>
+</head>
+<body class="landing-body">
+
+  <!-- ========================================================================
+       HEADER STICKY
+       ======================================================================== -->
+  <header class="lp-header">
+    <div class="lp-container lp-header-inner">
+      <a href="#inicio" class="lp-brand" aria-label="Leadry Página Inicial">
+        <img src="assets/img/logo-leadry.png" alt="Leadry — CRM, Pedidos e Estoque">
+      </a>
+
+      <nav class="lp-nav" aria-label="Navegação principal">
+        <a href="#segmentos">Segmentos</a>
+        <a href="#funcionalidades">Funcionalidades</a>
+        <a href="#como-funciona">Como Funciona</a>
+        <a href="#planos">Planos</a>
+        <a href="#demonstracao">Demonstração</a>
+      </nav>
+
+      <div class="lp-header-actions">
+        <a href="https://app.leadry.com.br/login.html" class="lp-btn lp-btn-ghost">Entrar</a>
+        <a href="https://app.leadry.com.br/login.html?modo=trial" class="lp-btn lp-btn-primary">Testar Grátis (14 dias)</a>
+      </div>
+
+      <button type="button" class="lp-menu-toggle" id="lpMenuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="lp-mobile-menu" id="lpMobileMenu">
+      <a href="#segmentos" class="lp-mobile-link">Segmentos</a>
+      <a href="#funcionalidades" class="lp-mobile-link">Funcionalidades</a>
+      <a href="#como-funciona" class="lp-mobile-link">Como Funciona</a>
+      <a href="#planos" class="lp-mobile-link">Planos</a>
+      <a href="#demonstracao" class="lp-mobile-link">Demonstração</a>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.65rem; padding-top: 0.4rem;">
+        <a href="https://app.leadry.com.br/login.html" class="lp-btn lp-btn-outline">Entrar</a>
+        <a href="https://app.leadry.com.br/login.html?modo=trial" class="lp-btn lp-btn-primary">Testar Grátis</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ======================================================================
+         HERO SECTION
+         ====================================================================== -->
+    <section class="lp-hero">
+      <div class="lp-container lp-hero-grid">
+        <div>
+          <span class="lp-pill">
+            <span class="lp-pill-dot"></span>
+            CRM + Pedidos + Estoque + Financeiro + WhatsApp
+          </span>
+          <h1>Seus clientes, pedidos e estoque em <span>total sintonia.</span></h1>
+          <p class="lp-hero-sub">
+            A plataforma comercial completa para empresas de <strong>vendas consultivas, operações sob encomenda e comércio</strong>. Centralize leads do WhatsApp, emita orçamentos profissionais em PDF, dê baixa automática no estoque e controle o financeiro sem planilhas paralelas.
+          </p>
+
+          <div class="lp-hero-ctas">
+            <a href="https://app.leadry.com.br/login.html?modo=trial" class="lp-btn lp-btn-primary lp-btn-lg">
+              🚀 Começar Teste Grátis (14 dias)
+            </a>
+            <a href="#demonstracao" class="lp-btn lp-btn-outline lp-btn-lg">
+              Agendar Demonstração
+            </a>
+          </div>
+
+          <div class="lp-hero-checks">
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              100% online no computador e celular
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Sem taxa por mensagem no WhatsApp
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Importação rápida via Excel/CSV
+            </span>
+          </div>
+        </div>
+
+        <!-- Preview visual fiel do produto -->
+        <div class="lp-mockup-shell" aria-label="Prévia da interface do Leadry">
+          <div class="lp-mockup-topbar">
+            <div class="lp-mockup-dots"><i></i><i></i><i></i></div>
+            <span>Leadry CRM & Gestão — Painel Comercial</span>
+            <span style="color: #6EE7B7;">● Online</span>
+          </div>
+          <div class="lp-mockup-body">
+            <div class="lp-mockup-kpis">
+              <div class="lp-kpi-mini">
+                <small>Leads Quentes</small>
+                <strong>18 🔥</strong>
+              </div>
+              <div class="lp-kpi-mini">
+                <small>Em Propostas</small>
+                <strong>R$ 84,5 mil</strong>
+              </div>
+              <div class="lp-kpi-mini">
+                <small>NPS Pós-Venda</small>
+                <strong>4,9 ⭐</strong>
+              </div>
+            </div>
+
+            <div class="lp-mockup-kanban">
+              <div class="lp-kanban-col">
+                <div class="lp-kanban-head"><span>📥 Novo Lead</span><span>4</span></div>
+                <div class="lp-kanban-card">
+                  <strong>Residencial Jardins</strong>
+                  <div class="lp-k-val">R$ 18.400,00</div>
+                  <span class="lp-k-tag lp-k-wpp">WhatsApp Sync</span>
+                </div>
+                <div class="lp-kanban-card">
+                  <strong>Clínica Bela Vista</strong>
+                  <div class="lp-k-val">R$ 7.200,00</div>
+                  <span class="lp-k-tag lp-k-hot">🔥 Prioridade</span>
+                </div>
+              </div>
+
+              <div class="lp-kanban-col">
+                <div class="lp-kanban-head"><span>📑 Proposta</span><span>3</span></div>
+                <div class="lp-kanban-card">
+                  <strong>Colégio Conexão</strong>
+                  <div class="lp-k-val">R$ 68.326,39</div>
+                  <span class="lp-k-tag lp-k-hot">PDF Enviado</span>
+                </div>
+                <div class="lp-kanban-card">
+                  <strong>Studio Arquitetura</strong>
+                  <div class="lp-k-val">R$ 12.900,00</div>
+                  <span class="lp-k-tag lp-k-ok">Medição OK</span>
+                </div>
+              </div>
+
+              <div class="lp-kanban-col">
+                <div class="lp-kanban-head"><span>🤝 Fechado</span><span>9</span></div>
+                <div class="lp-kanban-card">
+                  <strong>Construtora Alpha</strong>
+                  <div class="lp-k-val">R$ 34.500,00</div>
+                  <span class="lp-k-tag lp-k-ok">✓ Estoque + Caixa</span>
+                </div>
+                <div class="lp-kanban-card">
+                  <strong>Casa Moderna Ltda</strong>
+                  <div class="lp-k-val">R$ 9.850,00</div>
+                  <span class="lp-k-tag lp-k-ok">✓ Romaneio A4</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lp-mockup-flow">
+              <span>⚡ Aprovou o orçamento? Estoque, financeiro e comissão atualizam na hora.</span>
+              <span class="lp-flow-badge">1 Clique</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SEGMENTOS ATENDIDOS (POSICIONAMENTO HÍBRIDO)
+         ====================================================================== -->
+    <section class="lp-segments-strip" id="segmentos">
+      <div class="lp-container">
+        <div class="lp-segments-title">Projetado para quem vende no atendimento direto, sob encomenda ou no balcão</div>
+        <div class="lp-segments-grid">
+          <span class="lp-segment-chip">🪑 Móveis Planejados & Marcenarias</span>
+          <span class="lp-segment-chip">🧱 Revestimentos, Portas & Acabamentos</span>
+          <span class="lp-segment-chip">🪟 Vidraçarias, Esquadrias & Marmorarias</span>
+          <span class="lp-segment-chip">🏪 Comércio, Lojas & Distribuidoras</span>
+          <span class="lp-segment-chip">🛠️ Prestadores de Serviço & Instalações</span>
+          <span class="lp-segment-chip">🔧 Oficinas, Estúdios & Assistências Técnicas</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         VITRINE DE FUNCIONALIDADES
+         ====================================================================== -->
+    <section class="lp-section" id="funcionalidades">
+      <div class="lp-container">
+        <div class="lp-section-header">
+          <span class="lp-pill"><span class="lp-pill-dot"></span>Tudo conectado em um só lugar</span>
+          <h2>O que você precisa para vender mais e nunca mais perder controle</h2>
+          <p>Do primeiro "oi" no WhatsApp até o pagamento das parcelas e a avaliação do cliente — sem digitar a mesma venda em três sistemas diferentes.</p>
+        </div>
+
+        <div class="lp-features-grid">
+          <article class="lp-feature-card">
+            <div class="lp-feature-icon">📊</div>
+            <h3>Funil CRM (Kanban) & Follow-up</h3>
+            <p>Arraste leads entre etapas, visualize o termômetro de esfriamento automático e receba alertas de orçamentos parados há mais de 3 dias para resgate imediato.</p>
+          </article>
+
+          <article class="lp-feature-card">
+            <div class="lp-feature-icon">📄</div>
+            <h3>Propostas em PDF & Romaneio</h3>
+            <p>Emita orçamentos com seu logotipo, parcelamento detalhado (sinal + saldo) e envio formatado no WhatsApp. Gere também o Romaneio de entrega/montagem sem valores.</p>
+          </article>
+
+          <article class="lp-feature-card">
+            <div class="lp-feature-icon">📦</div>
+            <h3>Estoque Transacional (ACID)</h3>
+            <p>Baixa automática e segura ao aprovar pedidos, estorno ao cancelar, alertas de estoque mínimo, controle de peso líquido/bruto e sugestão de reposição via WhatsApp do fornecedor.</p>
+          </article>
+
+          <article class="lp-feature-card">
+            <div class="lp-feature-icon">💰</div>
+            <h3>Financeiro & Fluxo de Caixa</h3>
+            <p>Contas a receber geradas automaticamente pelas parcelas do pedido, lançamento de despesas, aviso de contas atrasadas e saldo líquido mensal em tempo real.</p>
+          </article>
+
+          <article class="lp-feature-card">
+            <div class="lp-feature-icon">💬</div>
+            <h3>Extensão WhatsApp Web + Timeline 360°</h3>
+            <p>Cada vendedor usa seu próprio WhatsApp Web, cadastra contatos em 1 clique e sincroniza conversas na Linha do Tempo completa do cliente dentro do CRM.</p>
+          </article>
+
+          <article class="lp-feature-card">
+            <div class="lp-feature-icon">📅</div>
+            <h3>Agenda & Visitas Técnicas</h3>
+            <p>Agende medições, reuniões, entregas e montagens vinculados ao cliente, com exportação 1-clique para Google Agenda/.ics e confirmação pronta pelo WhatsApp.</p>
+          </article>
+
+          <article class="lp-feature-card">
+            <div class="lp-feature-icon">🏷️</div>
+            <h3>Tabelas de Preço, Trava & Comissões</h3>
+            <p>Crie tabelas diferenciadas (Varejo, Atacado, Parceiros), defina limite máximo de desconto por vendedor, proteja o preço de custo e liquide comissões mensais em cliques.</p>
+          </article>
+
+          <article class="lp-feature-card">
+            <div class="lp-feature-icon">⭐</div>
+            <h3>Pós-Venda, Vistoria & NPS</h3>
+            <p>Registre o aceite de entrega (aprovado ou com ressalvas), avalie a satisfação do cliente com média NPS no painel e colete depoimentos reais para fortalecer sua marca.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         COMO FUNCIONA NA PRÁTICA
+         ====================================================================== -->
+    <section class="lp-section lp-section-dark" id="como-funciona">
+      <div class="lp-container">
+        <div class="lp-section-header">
+          <span class="lp-pill" style="background: rgba(16, 185, 129, 0.2); color: #A7F3D0;">
+            <span class="lp-pill-dot"></span>Fluxo sem retrabalho
+          </span>
+          <h2>Sua operação comercial rodando em 4 passos simples</h2>
+          <p style="color: #A7F3D0;">Cada etapa alimenta automaticamente a próxima — sua equipe ganha velocidade e você ganha previsibilidade.</p>
+        </div>
+
+        <div class="lp-steps-grid">
+          <div class="lp-step-card">
+            <span class="lp-step-num">1</span>
+            <h3>Capte e organize os leads</h3>
+            <p>Cadastre clientes direto do WhatsApp Web ou do Kanban e acompanhe cada negociação com histórico completo na Timeline 360°.</p>
+          </div>
+          <div class="lp-step-card">
+            <span class="lp-step-num">2</span>
+            <h3>Envie propostas que fecham</h3>
+            <p>Monte o orçamento com sua tabela de preço, sinal e parcelas, gere o PDF A4 com sua marca e envie no WhatsApp em segundos.</p>
+          </div>
+          <div class="lp-step-card">
+            <span class="lp-step-num">3</span>
+            <h3>Aprove em 1 clique</h3>
+            <p>Ao fechar, o Leadry baixa o estoque automaticamente, lança as parcelas no financeiro, calcula a comissão e move o cliente no funil.</p>
+          </div>
+          <div class="lp-step-card">
+            <span class="lp-step-num">4</span>
+            <h3>Entregue e fidelize</h3>
+            <p>Agende visita ou entrega, imprima o romaneio técnico sem valores e finalize com termo de vistoria e pesquisa NPS.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         TABELA COMPARATIVA DE PLANOS (SEM VALORES PÚBLICOS)
+         ====================================================================== -->
+    <section class="lp-section lp-section-white" id="planos">
+      <div class="lp-container">
+        <div class="lp-section-header">
+          <span class="lp-pill"><span class="lp-pill-dot"></span>Planos flexíveis</span>
+          <h2>Escolha o plano ideal para o momento da sua empresa</h2>
+          <p>Planos sob medida para equipes enxutas ou operações completas. Fale com nosso time comercial para receber uma proposta personalizada e conhecer o sistema ao vivo.</p>
+        </div>
+
+        <div class="lp-plans-grid">
+          <!-- PLANO BÁSICO -->
+          <div class="lp-plan-card">
+            <h3 class="lp-plan-name">Básico</h3>
+            <p class="lp-plan-desc">Ideal para organizar leads, catálogo, estoque e envio de orçamentos profissionais.</p>
+            <div class="lp-plan-tag-consult">💬 Valor sob consulta comercial</div>
+            <ul class="lp-plan-list">
+              <li><span class="check">✓</span> Funil CRM (Kanban) com termômetro de leads</li>
+              <li><span class="check">✓</span> Cadastro completo de clientes e fornecedores (PF/PJ)</li>
+              <li><span class="check">✓</span> Catálogo de produtos com controle de estoque ACID</li>
+              <li><span class="check">✓</span> Emissão de orçamentos e pedidos em PDF com sua logo</li>
+              <li><span class="check">✓</span> Envio rápido de proposta pelo WhatsApp</li>
+              <li><span class="check">✓</span> Alertas de estoque mínimo e follow-up de orçamentos</li>
+              <li><span class="check">✓</span> Importação de clientes e produtos via CSV/Excel</li>
+            </ul>
+            <div class="lp-plan-actions">
+              <button type="button" class="lp-btn lp-btn-outline lp-btn-block" onclick="selecionarPlanoDemo('Plano Básico')">
+                Consultar Plano Básico
+              </button>
+            </div>
+          </div>
+
+          <!-- PLANO PROFISSIONAL -->
+          <div class="lp-plan-card featured">
+            <span class="lp-plan-badge">Mais Escolhido</span>
+            <h3 class="lp-plan-name">Profissional</h3>
+            <p class="lp-plan-desc">Gestão comercial completa de ponta a ponta para equipes de vendas e operações sob encomenda.</p>
+            <div class="lp-plan-tag-consult">⭐ Condição especial na demonstração</div>
+            <ul class="lp-plan-list">
+              <li><span class="check">✓</span> <strong>Tudo do Plano Básico</strong></li>
+              <li><span class="check">✓</span> Financeiro completo (Contas a Receber, Pagar e Fluxo de Caixa)</li>
+              <li><span class="check">✓</span> Extensão WhatsApp Web + Timeline 360° do cliente</li>
+              <li><span class="check">✓</span> Tabelas de preço personalizadas e trava de desconto</li>
+              <li><span class="check">✓</span> Apuração e liquidação mensal de comissões</li>
+              <li><span class="check">✓</span> Agenda de visitas/medições + Google Agenda e .ics</li>
+              <li><span class="check">✓</span> Romaneio de entrega/montagem (sem valores) + Pós-Venda NPS</li>
+              <li><span class="check">✓</span> Central de reposição com cotação no WhatsApp do fornecedor</li>
+            </ul>
+            <div class="lp-plan-actions">
+              <a href="https://app.leadry.com.br/login.html?modo=trial" class="lp-btn lp-btn-primary lp-btn-block">
+                🚀 Testar 14 Dias Grátis Agora
+              </a>
+              <a href="https://wa.me/5516996189596?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Plano%20Profissional%20do%20Leadry%20e%20gostaria%20de%20conhecer%20os%20valores." target="_blank" rel="noopener noreferrer" class="lp-btn lp-btn-ghost lp-btn-block" data-wpp-msg="Olá! Tenho interesse no Plano Profissional do Leadry e gostaria de conhecer os valores.">
+                Falar direto no WhatsApp →
+              </a>
+            </div>
+          </div>
+
+          <!-- PLANO ENTERPRISE -->
+          <div class="lp-plan-card">
+            <h3 class="lp-plan-name">Enterprise</h3>
+            <p class="lp-plan-desc">Para operações com equipe maior, múltiplas frentes comerciais e acompanhamento dedicado.</p>
+            <div class="lp-plan-tag-consult">🏢 Proposta personalizada</div>
+            <ul class="lp-plan-list">
+              <li><span class="check">✓</span> <strong>Tudo do Plano Profissional</strong></li>
+              <li><span class="check">✓</span> Equipe expandida com perfis Admin, Gerente, Estoque e Vendedor</li>
+              <li><span class="check">✓</span> Implantação assistida e migração guiada de planilhas</li>
+              <li><span class="check">✓</span> Treinamento ao vivo para vendedores e gestores</li>
+              <li><span class="check">✓</span> Suporte prioritário direto via WhatsApp</li>
+              <li><span class="check">✓</span> Prioridade no roadmap de novas integrações e módulos</li>
+            </ul>
+            <div class="lp-plan-actions">
+              <button type="button" class="lp-btn lp-btn-outline lp-btn-block" onclick="selecionarPlanoDemo('Plano Enterprise')">
+                Consultar Plano Enterprise
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         DEMONSTRAÇÃO & FORMULÁRIO DE CONTATO COMERCIAL
+         ====================================================================== -->
+    <section class="lp-section" id="demonstracao">
+      <div class="lp-container lp-demo-grid">
+        <div class="lp-demo-info">
+          <span class="lp-pill"><span class="lp-pill-dot"></span>Demonstração ao vivo</span>
+          <h2>Veja o Leadry funcionando na rotina da sua empresa</h2>
+          <p>
+            Em uma conversa rápida de 15 minutos, mostramos como organizar seus orçamentos, estoque, vendedores e financeiro sem complicação.
+          </p>
+
+          <ul class="lp-demo-bullets">
+            <li><span class="icon">✓</span> Apresentação personalizada para o seu segmento de atuação</li>
+            <li><span class="icon">✓</span> Simulação real de orçamento em PDF, baixa de estoque e fluxo de caixa</li>
+            <li><span class="icon">✓</span> Orientação de migração gratuita das suas planilhas atuais</li>
+          </ul>
+
+          <div class="lp-contact-cards">
+            <a id="lpCardWpp" href="https://wa.me/5516996189596?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20do%20Leadry." target="_blank" rel="noopener noreferrer" class="lp-contact-item" data-wpp-msg="Olá! Gostaria de agendar uma demonstração do Leadry.">
+              <div class="lp-feature-icon" style="margin-bottom: 0; background: #DCFCE7; color: #15803D;">💬</div>
+              <div>
+                <strong>WhatsApp Comercial: (16) 99618-9596</strong>
+                <small>Atendimento direto com nossa equipe comercial</small>
+              </div>
+            </a>
+
+            <a href="mailto:contato@leadry.com.br?subject=Demonstra%C3%A7%C3%A3o%20Leadry" class="lp-contact-item">
+              <div class="lp-feature-icon" style="margin-bottom: 0;">✉️</div>
+              <div>
+                <strong>contato@leadry.com.br</strong>
+                <small>Prefere e-mail? Respondemos rapidamente</small>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="lp-form-card">
+          <h3>Agendar Demonstração ou Testar Grátis</h3>
+          <p>Preencha seus dados abaixo. Nossa equipe recebe na hora e entra em contato pelo WhatsApp.</p>
+
+          <div id="lpFormFeedback" class="lp-feedback" role="alert"></div>
+
+          <form id="formLeadComercial" onsubmit="enviarLeadComercial(event)">
+            <!-- Campo honeypot invisível anti-spam -->
+            <input type="text" name="website" id="leadWebsite" class="lp-hp" tabindex="-1" autocomplete="off">
+
+            <div class="lp-form-row">
+              <div class="lp-field">
+                <label for="leadNome">Seu Nome *</label>
+                <input type="text" id="leadNome" class="lp-input" placeholder="Ex: João Silva" required>
+              </div>
+              <div class="lp-field">
+                <label for="leadEmpresa">Nome da Empresa</label>
+                <input type="text" id="leadEmpresa" class="lp-input" placeholder="Ex: Silva Planejados">
+              </div>
+            </div>
+
+            <div class="lp-form-row">
+              <div class="lp-field">
+                <label for="leadWhatsapp">WhatsApp (com DDD) *</label>
+                <input type="tel" id="leadWhatsapp" class="lp-input" placeholder="(16) 99999-9999" required oninput="mascararTelefoneLead(this)">
+              </div>
+              <div class="lp-field">
+                <label for="leadEmail">E-mail Comercial</label>
+                <input type="email" id="leadEmail" class="lp-input" placeholder="voce@empresa.com.br">
+              </div>
+            </div>
+
+            <div class="lp-form-row">
+              <div class="lp-field">
+                <label for="leadSegmento">Segmento</label>
+                <select id="leadSegmento" class="lp-input">
+                  <option value="">Selecione seu ramo...</option>
+                  <option value="Móveis Planejados / Marcenaria">Móveis Planejados / Marcenaria</option>
+                  <option value="Revestimentos / Vidraçaria / Esquadrias">Revestimentos / Vidraçaria / Esquadrias</option>
+                  <option value="Comércio / Loja Física ou Online">Comércio / Loja Física ou Online</option>
+                  <option value="Distribuidora / Atacado">Distribuidora / Atacado</option>
+                  <option value="Serviços / Instalações / Obras">Serviços / Instalações / Obras</option>
+                  <option value="Oficina / Assistência Técnica / Estúdio">Oficina / Assistência Técnica / Estúdio</option>
+                  <option value="Outro segmento">Outro segmento</option>
+                </select>
+              </div>
+              <div class="lp-field">
+                <label for="leadPlano">Interesse</label>
+                <select id="leadPlano" class="lp-input">
+                  <option value="Demonstração Gratuita">Agendar Demonstração Gratuita</option>
+                  <option value="Testar Grátis">Solicitar Teste Grátis</option>
+                  <option value="Plano Básico">Plano Básico</option>
+                  <option value="Plano Profissional">Plano Profissional</option>
+                  <option value="Plano Enterprise">Plano Enterprise</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="lp-field">
+              <label for="leadMensagem">Como podemos ajudar? (opcional)</label>
+              <textarea id="leadMensagem" class="lp-input" rows="2" placeholder="Ex: Quantos vendedores você tem hoje ou qual processo quer organizar primeiro?"></textarea>
+            </div>
+
+            <button type="submit" id="btnEnviarLead" class="lp-btn lp-btn-primary lp-btn-lg lp-btn-block">
+              Solicitar Demonstração Agora
+            </button>
+            <p style="font-size: 0.76rem; color: var(--lp-muted); text-align: center; margin-top: 0.7rem; margin-bottom: 0;">
+              Ao enviar, você concorda com nossos <a href="termos.html" target="_blank" style="color: var(--lp-primary); text-decoration: underline;">Termos de Uso</a> e <a href="privacidade.html" target="_blank" style="color: var(--lp-primary); text-decoration: underline;">Política de Privacidade (LGPD)</a>.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="lp-footer">
+    <div class="lp-container">
+      <div class="lp-footer-grid">
+        <div>
+          <img src="assets/img/logo-leadry.png" alt="Leadry" class="lp-footer-logo">
+          <p style="font-size: 0.9rem; max-width: 340px;">
+            Seus clientes, pedidos e estoque em total sintonia. Plataforma SaaS Multi-Tenant com isolamento completo de dados por empresa.
+          </p>
+        </div>
+
+        <div>
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#segmentos">Segmentos Atendidos</a></li>
+            <li><a href="#funcionalidades">Funcionalidades</a></li>
+            <li><a href="#planos">Planos</a></li>
+            <li><a href="#demonstracao">Agendar Demonstração</a></li>
+            <li><a href="https://app.leadry.com.br/login.html">Área do Cliente (Entrar)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contato &amp; Legal</h4>
+          <ul>
+            <li><a href="https://wa.me/5516996189596?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Leadry." target="_blank" rel="noopener noreferrer" data-wpp-msg="Olá! Vim pelo site do Leadry.">WhatsApp: (16) 99618-9596</a></li>
+            <li><a href="mailto:contato@leadry.com.br">contato@leadry.com.br</a></li>
+            <li><a href="termos.html">Termos de Uso</a></li>
+            <li><a href="privacidade.html">Política de Privacidade (LGPD)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="lp-footer-bottom">
+        <span>© 2026 Leadry. Todos os direitos reservados.</span>
+        <span>
+          <a href="termos.html" style="color: #6EE7B7;">Termos de Uso</a> &nbsp;•&nbsp;
+          <a href="privacidade.html" style="color: #6EE7B7;">Privacidade (LGPD)</a> &nbsp;•&nbsp;
+          Dados protegidos e isolados por empresa
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante WhatsApp -->
+  <a href="https://wa.me/5516996189596?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20o%20Leadry." target="_blank" rel="noopener noreferrer" class="lp-wpp-float" aria-label="Falar com o Leadry no WhatsApp" data-wpp-msg="Olá! Gostaria de conhecer o Leadry.">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span>Falar no WhatsApp</span>
+  </a>
+
+  <!-- Scripts -->
+  <script src="assets/js/config-comercial.js?v=1.12.2"></script>
+  <script>
+    // Sincroniza todos os botões de WhatsApp com a configuração centralizada
+    (function sincronizarLinksComerciais() {
+      if (!window.LEADRY_COMERCIAL) return;
+      document.querySelectorAll('[data-wpp-msg]').forEach(el => {
+        const msg = el.getAttribute('data-wpp-msg') || '';
+        el.href = window.LEADRY_COMERCIAL.linkWhatsapp(msg);
+      });
+    })();
+
+    // Menu mobile
+    const menuBtn = document.getElementById('lpMenuToggle');
+    const mobileMenu = document.getElementById('lpMobileMenu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        const aberto = mobileMenu.classList.toggle('open');
+        menuBtn.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+      });
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.remove('open');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+
+    // Pré-seleciona plano e rola para o formulário de demonstração
+    function selecionarPlanoDemo(nomePlano) {
+      const sel = document.getElementById('leadPlano');
+      if (sel) sel.value = nomePlano;
+      const secao = document.getElementById('demonstracao');
+      if (secao) secao.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      setTimeout(() => {
+        const inpNome = document.getElementById('leadNome');
+        if (inpNome) inpNome.focus();
+      }, 450);
+    }
+
+    // Máscara de WhatsApp brasileiro
+    function mascararTelefoneLead(inp) {
+      let v = inp.value.replace(/\D/g, '').slice(0, 11);
+      if (v.length > 6) {
+        v = v.length === 11
+          ? v.replace(/^(\d{2})(\d{5})(\d{4})$/, '($1) $2-$3')
+          : v.replace(/^(\d{2})(\d{4})(\d{0,4})$/, '($1) $2-$3');
+      } else if (v.length > 2) {
+        v = v.replace(/^(\d{2})(\d{0,5})$/, '($1) $2');
+      }
+      inp.value = v;
+    }
+
+    // Envio do formulário de lead comercial para api/contato_comercial.php
+    async function enviarLeadComercial(e) {
+      e.preventDefault();
+
+      const feedback = document.getElementById('lpFormFeedback');
+      const btn = document.getElementById('btnEnviarLead');
+      const textoOriginal = btn.textContent;
+
+      feedback.className = 'lp-feedback';
+      feedback.innerHTML = '';
+
+      const payload = {
+        nome: document.getElementById('leadNome').value.trim(),
+        empresa: document.getElementById('leadEmpresa').value.trim(),
+        whatsapp: document.getElementById('leadWhatsapp').value.trim(),
+        email: document.getElementById('leadEmail').value.trim(),
+        segmento: document.getElementById('leadSegmento').value,
+        plano_interesse: document.getElementById('leadPlano').value,
+        mensagem: document.getElementById('leadMensagem').value.trim(),
+        website: document.getElementById('leadWebsite').value
+      };
+
+      btn.disabled = true;
+      btn.textContent = 'Enviando solicitação...';
+
+      try {
+        const res = await fetch('api/contato_comercial.php', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+
+        if (!res.ok || !data.sucesso) {
+          throw new Error(data.erro || 'Não foi possível enviar sua solicitação agora.');
+        }
+
+        const linkWpp = data.whatsapp_url || (window.LEADRY_COMERCIAL
+          ? window.LEADRY_COMERCIAL.linkWhatsapp(`Olá! Me chamo ${payload.nome} e solicitei uma demonstração do Leadry.`)
+          : 'https://wa.me/5516996189596');
+
+        feedback.className = 'lp-feedback success';
+        feedback.innerHTML = `
+          <strong>✅ ${data.mensagem}</strong>
+          <div style="margin-top: 0.7rem;">
+            <a href="${linkWpp}" target="_blank" rel="noopener noreferrer" class="lp-btn lp-btn-wpp" style="padding: 0.55rem 1rem; font-size: 0.85rem;">
+              💬 Agilizar atendimento no WhatsApp agora
+            </a>
+          </div>
+        `;
+        document.getElementById('formLeadComercial').reset();
+      } catch (err) {
+        const fallbackWpp = window.LEADRY_COMERCIAL
+          ? window.LEADRY_COMERCIAL.linkWhatsapp(`Olá! Me chamo ${payload.nome || ''} e gostaria de agendar uma demonstração do Leadry.`)
+          : 'https://wa.me/5516996189596';
+
+        feedback.className = 'lp-feedback error';
+        feedback.innerHTML = `
+          <strong>⚠️ ${err.message}</strong>
+          <div style="margin-top: 0.55rem;">
+            <a href="${fallbackWpp}" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; font-weight: 700;">
+              Falar diretamente pelo WhatsApp (16) 99618-9596 →
+            </a>
+          </div>
+        `;
+      } finally {
+        btn.disabled = false;
+        btn.textContent = textoOriginal;
+      }
+    }
+  </script>
+</body>
+</html>

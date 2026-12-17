@@ -1,0 +1,10 @@
+# Credenciais locais (NUNCA versionar)
+config/env.local.php
+config/env.producao.local.php
+config/env.homolog.local.php
+leadry-env.local.php
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+*.log
