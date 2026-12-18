@@ -260,7 +260,7 @@ h1, h2, h3, h4 {
    ============================================================================ */
 .lp-hero {
   position: relative;
-  padding: 4rem 0 4.5rem;
+  padding: 2.25rem 0 2rem;
   background:
     radial-gradient(circle at 85% 15%, rgba(13, 148, 136, 0.14), transparent 42%),
     radial-gradient(circle at 12% 75%, rgba(5, 150, 105, 0.11), transparent 45%),
@@ -270,8 +270,8 @@ h1, h2, h3, h4 {
 
 .lp-hero-grid {
   display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  gap: 3rem;
+  grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
+  gap: 1.65rem 2.75rem;
   align-items: center;
 }
 
@@ -296,15 +296,24 @@ h1, h2, h3, h4 {
 .lp-hero-ctas {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.85rem;
-  margin-bottom: 1.75rem;
+  gap: 0.75rem;
+  margin-bottom: 0;
+}
+
+.lp-hero-ctas .lp-btn-lg {
+  padding: 0.9rem 1.35rem;
 }
 
 .lp-hero-checks {
+  grid-column: 1 / -1;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.65rem 1.4rem;
-  font-size: 0.86rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem 2.25rem;
+  padding-top: 1.05rem;
+  border-top: 1px solid rgba(6, 78, 59, 0.09);
+  font-size: 0.9rem;
   font-weight: 500;
   color: var(--lp-muted);
 }
@@ -360,6 +369,26 @@ h1, h2, h3, h4 {
 .lp-mockup-body {
   padding: 1.15rem;
   background: var(--lp-bg);
+}
+
+.lp-mockup-media {
+  background: #FFFFFF;
+  border-bottom: 1px solid var(--lp-border);
+}
+
+.lp-mockup-screenshot {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.lp-mockup-footer {
+  padding: 0.75rem 1rem;
+  background: var(--lp-bg);
+}
+
+.lp-mockup-footer .lp-mockup-flow {
+  margin-top: 0;
 }
 
 .lp-mockup-kpis {
@@ -701,8 +730,43 @@ h1, h2, h3, h4 {
 .lp-plan-desc {
   font-size: 0.9rem;
   color: var(--lp-muted);
-  margin-bottom: 1.25rem;
+  margin-bottom: 1rem;
   min-height: 2.8rem;
+}
+
+.lp-plan-price {
+  display: flex;
+  align-items: baseline;
+  gap: 0.2rem;
+  margin-bottom: 0.85rem;
+  font-family: var(--lp-font-head);
+  color: var(--lp-dark);
+  font-variant-numeric: tabular-nums;
+}
+
+.lp-plan-currency {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--lp-muted);
+}
+
+.lp-plan-amount {
+  font-size: 2.35rem;
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--lp-dark);
+}
+
+.lp-plan-card.featured .lp-plan-amount {
+  color: var(--lp-primary);
+}
+
+.lp-plan-period {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--lp-muted);
+  margin-left: 0.15rem;
 }
 
 .lp-plan-tag-consult {
@@ -951,6 +1015,18 @@ h1, h2, h3, h4 {
   margin-bottom: 0.85rem;
 }
 
+.lp-footer-company {
+  margin-top: 1rem;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: #94A3B8;
+}
+
+.lp-footer-company strong {
+  color: #CBD5E1;
+  font-weight: 600;
+}
+
 .lp-footer h4 {
   color: #FFFFFF;
   font-size: 0.95rem;
@@ -1003,6 +1079,89 @@ h1, h2, h3, h4 {
 }
 
 /* ============================================================================
+   VITRINE DE TELAS REAIS (ABAS INTERATIVAS)
+   ============================================================================ */
+.lp-showcase-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-bottom: 1.75rem;
+}
+
+.lp-showcase-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.68rem 1.2rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--lp-border);
+  background: var(--lp-surface);
+  color: var(--lp-body);
+  font-family: var(--lp-font-head);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lp-showcase-tab:hover {
+  border-color: var(--lp-secondary);
+  background: var(--lp-bg);
+  color: var(--lp-dark);
+}
+
+.lp-showcase-tab.active,
+.lp-showcase-tab[aria-selected="true"] {
+  background: var(--lp-primary);
+  border-color: var(--lp-primary);
+  color: #FFFFFF;
+  box-shadow: 0 6px 18px -4px rgba(5, 150, 105, 0.35);
+}
+
+.lp-showcase-stage {
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.lp-showcase-figure {
+  margin: 0;
+}
+
+.lp-showcase-frame {
+  background: var(--lp-surface);
+  border: 1px solid #D1E3DD;
+  border-radius: 18px;
+  box-shadow: var(--lp-shadow-lg);
+  overflow: hidden;
+}
+
+.lp-showcase-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.lp-showcase-img.is-switching {
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+.lp-showcase-caption {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.94rem;
+  color: var(--lp-muted);
+  transition: opacity 0.2s ease;
+}
+
+.lp-showcase-caption.is-switching {
+  opacity: 0;
+}
+
+/* ============================================================================
    RESPONSIVIDADE
    ============================================================================ */
 @media (max-width: 1024px) {
@@ -1038,7 +1197,7 @@ h1, h2, h3, h4 {
     justify-content: center;
   }
   .lp-hero {
-    padding: 2.5rem 0 3rem;
+    padding: 1.75rem 0 2rem;
   }
   .lp-section {
     padding: 3.25rem 0;
@@ -1061,6 +1220,10 @@ h1, h2, h3, h4 {
   }
   .lp-hero-ctas .lp-btn {
     width: 100%;
+  }
+  .lp-hero-checks {
+    justify-content: flex-start;
+    gap: 0.6rem 1.25rem;
   }
   .lp-wpp-float span {
     display: none;

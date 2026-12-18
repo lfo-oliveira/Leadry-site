@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
 
   <!-- Estilos da Landing Page -->
-  <link rel="stylesheet" href="assets/css/landing.css?v=1.12.2">
+  <link rel="stylesheet" href="assets/css/landing.css?v=1.13.2">
 
   <!-- Dados Estruturados (SEO) -->
   <script type="application/ld+json">
@@ -43,7 +43,8 @@
     "description": "Plataforma SaaS de CRM, gestão de orçamentos e pedidos, controle de estoque transacional, financeiro e integração com WhatsApp Web.",
     "publisher": {
       "@type": "Organization",
-      "name": "Leadry",
+      "name": "LEADRY DESENVOLVIMENTO DE SOFTWARE SOB ENCOMENDA LTDA",
+      "taxID": "70.564.478/0001-20",
       "url": "https://www.leadry.com.br/",
       "email": "contato@leadry.com.br",
       "telephone": "+55-16-99618-9596"
@@ -72,7 +73,7 @@
 
       <div class="lp-header-actions">
         <a href="https://app.leadry.com.br/login.html" class="lp-btn lp-btn-ghost">Entrar</a>
-        <a href="https://app.leadry.com.br/login.html?modo=trial" class="lp-btn lp-btn-primary">Testar Grátis (14 dias)</a>
+        <a href="#demonstracao" class="lp-btn lp-btn-primary">Agendar Demonstração</a>
       </div>
 
       <button type="button" class="lp-menu-toggle" id="lpMenuToggle" aria-label="Abrir menu" aria-expanded="false">
@@ -90,7 +91,7 @@
       <a href="#demonstracao" class="lp-mobile-link">Demonstração</a>
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.65rem; padding-top: 0.4rem;">
         <a href="https://app.leadry.com.br/login.html" class="lp-btn lp-btn-outline">Entrar</a>
-        <a href="https://app.leadry.com.br/login.html?modo=trial" class="lp-btn lp-btn-primary">Testar Grátis</a>
+        <a href="#demonstracao" class="lp-btn lp-btn-primary">Agendar Demonstração</a>
       </div>
     </div>
   </header>
@@ -113,102 +114,53 @@
           </p>
 
           <div class="lp-hero-ctas">
-            <a href="https://app.leadry.com.br/login.html?modo=trial" class="lp-btn lp-btn-primary lp-btn-lg">
-              🚀 Começar Teste Grátis (14 dias)
-            </a>
-            <a href="#demonstracao" class="lp-btn lp-btn-outline lp-btn-lg">
+            <a href="#demonstracao" class="lp-btn lp-btn-primary lp-btn-lg">
               Agendar Demonstração
             </a>
-          </div>
-
-          <div class="lp-hero-checks">
-            <span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              100% online no computador e celular
-            </span>
-            <span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Sem taxa por mensagem no WhatsApp
-            </span>
-            <span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Importação rápida via Excel/CSV
-            </span>
+            <a href="https://wa.me/5516996189596?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20do%20Leadry." target="_blank" rel="noopener noreferrer" class="lp-btn lp-btn-outline lp-btn-lg" data-wpp-msg="Olá! Gostaria de agendar uma demonstração do Leadry.">
+              Falar no WhatsApp
+            </a>
           </div>
         </div>
 
-        <!-- Preview visual fiel do produto -->
-        <div class="lp-mockup-shell" aria-label="Prévia da interface do Leadry">
+        <!-- Preview real da interface do produto -->
+        <div class="lp-mockup-shell" aria-label="Tela real do painel comercial do Leadry">
           <div class="lp-mockup-topbar">
             <div class="lp-mockup-dots"><i></i><i></i><i></i></div>
-            <span>Leadry CRM & Gestão — Painel Comercial</span>
+            <span>Leadry CRM &amp; Gestão — Painel Comercial</span>
             <span style="color: #6EE7B7;">● Online</span>
           </div>
-          <div class="lp-mockup-body">
-            <div class="lp-mockup-kpis">
-              <div class="lp-kpi-mini">
-                <small>Leads Quentes</small>
-                <strong>18 🔥</strong>
-              </div>
-              <div class="lp-kpi-mini">
-                <small>Em Propostas</small>
-                <strong>R$ 84,5 mil</strong>
-              </div>
-              <div class="lp-kpi-mini">
-                <small>NPS Pós-Venda</small>
-                <strong>4,9 ⭐</strong>
-              </div>
-            </div>
-
-            <div class="lp-mockup-kanban">
-              <div class="lp-kanban-col">
-                <div class="lp-kanban-head"><span>📥 Novo Lead</span><span>4</span></div>
-                <div class="lp-kanban-card">
-                  <strong>Residencial Jardins</strong>
-                  <div class="lp-k-val">R$ 18.400,00</div>
-                  <span class="lp-k-tag lp-k-wpp">WhatsApp Sync</span>
-                </div>
-                <div class="lp-kanban-card">
-                  <strong>Clínica Bela Vista</strong>
-                  <div class="lp-k-val">R$ 7.200,00</div>
-                  <span class="lp-k-tag lp-k-hot">🔥 Prioridade</span>
-                </div>
-              </div>
-
-              <div class="lp-kanban-col">
-                <div class="lp-kanban-head"><span>📑 Proposta</span><span>3</span></div>
-                <div class="lp-kanban-card">
-                  <strong>Colégio Conexão</strong>
-                  <div class="lp-k-val">R$ 68.326,39</div>
-                  <span class="lp-k-tag lp-k-hot">PDF Enviado</span>
-                </div>
-                <div class="lp-kanban-card">
-                  <strong>Studio Arquitetura</strong>
-                  <div class="lp-k-val">R$ 12.900,00</div>
-                  <span class="lp-k-tag lp-k-ok">Medição OK</span>
-                </div>
-              </div>
-
-              <div class="lp-kanban-col">
-                <div class="lp-kanban-head"><span>🤝 Fechado</span><span>9</span></div>
-                <div class="lp-kanban-card">
-                  <strong>Construtora Alpha</strong>
-                  <div class="lp-k-val">R$ 34.500,00</div>
-                  <span class="lp-k-tag lp-k-ok">✓ Estoque + Caixa</span>
-                </div>
-                <div class="lp-kanban-card">
-                  <strong>Casa Moderna Ltda</strong>
-                  <div class="lp-k-val">R$ 9.850,00</div>
-                  <span class="lp-k-tag lp-k-ok">✓ Romaneio A4</span>
-                </div>
-              </div>
-            </div>
-
+          <div class="lp-mockup-media">
+            <img
+              src="assets/img/hero-kanban-real.png"
+              alt="Funil Kanban do Leadry com alertas de follow-up no WhatsApp"
+              width="1894"
+              height="920"
+              fetchpriority="high"
+              class="lp-mockup-screenshot"
+            >
+          </div>
+          <div class="lp-mockup-footer">
             <div class="lp-mockup-flow">
               <span>⚡ Aprovou o orçamento? Estoque, financeiro e comissão atualizam na hora.</span>
               <span class="lp-flow-badge">1 Clique</span>
             </div>
           </div>
+        </div>
+
+        <div class="lp-hero-checks">
+          <span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            100% online no computador e celular
+          </span>
+          <span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Sem taxa por mensagem no WhatsApp
+          </span>
+          <span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Importação rápida via Excel/CSV
+          </span>
         </div>
       </div>
     </section>
@@ -294,6 +246,94 @@
     </section>
 
     <!-- ======================================================================
+         CONHEÇA O SISTEMA POR DENTRO (TELAS REAIS)
+         ====================================================================== -->
+    <section class="lp-section lp-section-white" id="telas">
+      <div class="lp-container">
+        <div class="lp-section-header">
+          <span class="lp-pill"><span class="lp-pill-dot"></span>Conheça o sistema por dentro</span>
+          <h2>Veja suas vendas, atendimento e financeiro em telas reais</h2>
+          <p>Uma interface limpa e intuitiva feita para o dia a dia comercial: conversas do WhatsApp centralizadas no cadastro do cliente, indicadores gerenciais e fluxo de caixa no mesmo ambiente.</p>
+        </div>
+
+        <div class="lp-showcase-tabs" role="tablist" aria-label="Telas reais do Leadry">
+          <button
+            type="button"
+            role="tab"
+            id="lpTabTimeline"
+            class="lp-showcase-tab active"
+            aria-selected="true"
+            aria-controls="lpShowcasePanel"
+            tabindex="0"
+            data-showcase-tab
+            data-image="assets/img/demo-timeline-whatsapp.png"
+            data-alt="Linha do Tempo 360° com conversas sincronizadas do WhatsApp no Leadry"
+            data-caption="Conversas sincronizadas do WhatsApp, notas e histórico completo centralizados dentro do cadastro do cliente."
+            data-width="1887"
+            data-height="857"
+          >
+            💬 WhatsApp &amp; Linha do Tempo 360°
+          </button>
+
+          <button
+            type="button"
+            role="tab"
+            id="lpTabBi"
+            class="lp-showcase-tab"
+            aria-selected="false"
+            aria-controls="lpShowcasePanel"
+            tabindex="-1"
+            data-showcase-tab
+            data-image="assets/img/demo-bi-dre.png"
+            data-alt="Relatórios gerenciais, conversão do funil CRM e DRE simplificada no Leadry"
+            data-caption="Visão gerencial de vendas, conversão do funil CRM, evolução mensal e DRE simplificada."
+            data-width="1879"
+            data-height="848"
+          >
+            📈 Relatórios, Curva ABC &amp; DRE
+          </button>
+
+          <button
+            type="button"
+            role="tab"
+            id="lpTabFinanceiro"
+            class="lp-showcase-tab"
+            aria-selected="false"
+            aria-controls="lpShowcasePanel"
+            tabindex="-1"
+            data-showcase-tab
+            data-image="assets/img/demo-financeiro-caixa.png"
+            data-alt="Financeiro, contas a pagar, contas a receber e fluxo de caixa consolidado no Leadry"
+            data-caption="Controle de contas a pagar, contas a receber e saldo consolidado por conta/caixa em tempo real."
+            data-width="1903"
+            data-height="867"
+          >
+            💰 Financeiro &amp; Fluxo de Caixa
+          </button>
+        </div>
+
+        <div class="lp-showcase-stage" id="lpShowcasePanel" role="tabpanel" aria-labelledby="lpTabTimeline">
+          <figure class="lp-showcase-figure">
+            <div class="lp-showcase-frame">
+              <img
+                id="lpShowcaseImg"
+                src="assets/img/demo-timeline-whatsapp.png"
+                alt="Linha do Tempo 360° com conversas sincronizadas do WhatsApp no Leadry"
+                width="1887"
+                height="857"
+                loading="lazy"
+                class="lp-showcase-img"
+              >
+            </div>
+            <figcaption id="lpShowcaseCaption" class="lp-showcase-caption">
+              Conversas sincronizadas do WhatsApp, notas e histórico completo centralizados dentro do cadastro do cliente.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
          COMO FUNCIONA NA PRÁTICA
          ====================================================================== -->
     <section class="lp-section lp-section-dark" id="como-funciona">
@@ -332,14 +372,14 @@
     </section>
 
     <!-- ======================================================================
-         TABELA COMPARATIVA DE PLANOS (SEM VALORES PÚBLICOS)
+         TABELA COMPARATIVA DE PLANOS
          ====================================================================== -->
     <section class="lp-section lp-section-white" id="planos">
       <div class="lp-container">
         <div class="lp-section-header">
-          <span class="lp-pill"><span class="lp-pill-dot"></span>Planos flexíveis</span>
+          <span class="lp-pill"><span class="lp-pill-dot"></span>Planos transparentes</span>
           <h2>Escolha o plano ideal para o momento da sua empresa</h2>
-          <p>Planos sob medida para equipes enxutas ou operações completas. Fale com nosso time comercial para receber uma proposta personalizada e conhecer o sistema ao vivo.</p>
+          <p>Planos transparentes para equipes enxutas ou operações completas. Agende uma demonstração ao vivo e tire todas as dúvidas antes de contratar.</p>
         </div>
 
         <div class="lp-plans-grid">
@@ -347,7 +387,12 @@
           <div class="lp-plan-card">
             <h3 class="lp-plan-name">Básico</h3>
             <p class="lp-plan-desc">Ideal para organizar leads, catálogo, estoque e envio de orçamentos profissionais.</p>
-            <div class="lp-plan-tag-consult">💬 Valor sob consulta comercial</div>
+            <div class="lp-plan-price">
+              <span class="lp-plan-currency">R$</span>
+              <span class="lp-plan-amount">89,90</span>
+              <span class="lp-plan-period">/mês</span>
+            </div>
+            <div class="lp-plan-tag-consult">Até 2 usuários ativos e 300 produtos ativos</div>
             <ul class="lp-plan-list">
               <li><span class="check">✓</span> Funil CRM (Kanban) com termômetro de leads</li>
               <li><span class="check">✓</span> Cadastro completo de clientes e fornecedores (PF/PJ)</li>
@@ -359,7 +404,7 @@
             </ul>
             <div class="lp-plan-actions">
               <button type="button" class="lp-btn lp-btn-outline lp-btn-block" onclick="selecionarPlanoDemo('Plano Básico')">
-                Consultar Plano Básico
+                Agendar Demonstração
               </button>
             </div>
           </div>
@@ -369,7 +414,12 @@
             <span class="lp-plan-badge">Mais Escolhido</span>
             <h3 class="lp-plan-name">Profissional</h3>
             <p class="lp-plan-desc">Gestão comercial completa de ponta a ponta para equipes de vendas e operações sob encomenda.</p>
-            <div class="lp-plan-tag-consult">⭐ Condição especial na demonstração</div>
+            <div class="lp-plan-price">
+              <span class="lp-plan-currency">R$</span>
+              <span class="lp-plan-amount">179,90</span>
+              <span class="lp-plan-period">/mês</span>
+            </div>
+            <div class="lp-plan-tag-consult">Até 6 usuários ativos e 2.000 produtos ativos</div>
             <ul class="lp-plan-list">
               <li><span class="check">✓</span> <strong>Tudo do Plano Básico</strong></li>
               <li><span class="check">✓</span> Financeiro completo (Contas a Receber, Pagar e Fluxo de Caixa)</li>
@@ -381,10 +431,10 @@
               <li><span class="check">✓</span> Central de reposição com cotação no WhatsApp do fornecedor</li>
             </ul>
             <div class="lp-plan-actions">
-              <a href="https://app.leadry.com.br/login.html?modo=trial" class="lp-btn lp-btn-primary lp-btn-block">
-                🚀 Testar 14 Dias Grátis Agora
-              </a>
-              <a href="https://wa.me/5516996189596?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Plano%20Profissional%20do%20Leadry%20e%20gostaria%20de%20conhecer%20os%20valores." target="_blank" rel="noopener noreferrer" class="lp-btn lp-btn-ghost lp-btn-block" data-wpp-msg="Olá! Tenho interesse no Plano Profissional do Leadry e gostaria de conhecer os valores.">
+              <button type="button" class="lp-btn lp-btn-primary lp-btn-block" onclick="selecionarPlanoDemo('Plano Profissional')">
+                Agendar Demonstração
+              </button>
+              <a href="https://wa.me/5516996189596?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Plano%20Profissional%20do%20Leadry%20e%20gostaria%20de%20agendar%20uma%20demonstra%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer" class="lp-btn lp-btn-ghost lp-btn-block" data-wpp-msg="Olá! Tenho interesse no Plano Profissional do Leadry e gostaria de agendar uma demonstração.">
                 Falar direto no WhatsApp →
               </a>
             </div>
@@ -394,7 +444,12 @@
           <div class="lp-plan-card">
             <h3 class="lp-plan-name">Enterprise</h3>
             <p class="lp-plan-desc">Para operações com equipe maior, múltiplas frentes comerciais e acompanhamento dedicado.</p>
-            <div class="lp-plan-tag-consult">🏢 Proposta personalizada</div>
+            <div class="lp-plan-price">
+              <span class="lp-plan-currency">R$</span>
+              <span class="lp-plan-amount">315,99</span>
+              <span class="lp-plan-period">/mês</span>
+            </div>
+            <div class="lp-plan-tag-consult">Usuários e produtos ilimitados</div>
             <ul class="lp-plan-list">
               <li><span class="check">✓</span> <strong>Tudo do Plano Profissional</strong></li>
               <li><span class="check">✓</span> Equipe expandida com perfis Admin, Gerente, Estoque e Vendedor</li>
@@ -405,7 +460,7 @@
             </ul>
             <div class="lp-plan-actions">
               <button type="button" class="lp-btn lp-btn-outline lp-btn-block" onclick="selecionarPlanoDemo('Plano Enterprise')">
-                Consultar Plano Enterprise
+                Agendar Demonstração
               </button>
             </div>
           </div>
@@ -451,7 +506,7 @@
         </div>
 
         <div class="lp-form-card">
-          <h3>Agendar Demonstração ou Testar Grátis</h3>
+          <h3>Agendar Demonstração</h3>
           <p>Preencha seus dados abaixo. Nossa equipe recebe na hora e entra em contato pelo WhatsApp.</p>
 
           <div id="lpFormFeedback" class="lp-feedback" role="alert"></div>
@@ -500,7 +555,6 @@
                 <label for="leadPlano">Interesse</label>
                 <select id="leadPlano" class="lp-input">
                   <option value="Demonstração Gratuita">Agendar Demonstração Gratuita</option>
-                  <option value="Testar Grátis">Solicitar Teste Grátis</option>
                   <option value="Plano Básico">Plano Básico</option>
                   <option value="Plano Profissional">Plano Profissional</option>
                   <option value="Plano Enterprise">Plano Enterprise</option>
@@ -514,7 +568,7 @@
             </div>
 
             <button type="submit" id="btnEnviarLead" class="lp-btn lp-btn-primary lp-btn-lg lp-btn-block">
-              Solicitar Demonstração Agora
+              Agendar Demonstração Agora
             </button>
             <p style="font-size: 0.76rem; color: var(--lp-muted); text-align: center; margin-top: 0.7rem; margin-bottom: 0;">
               Ao enviar, você concorda com nossos <a href="termos.html" target="_blank" style="color: var(--lp-primary); text-decoration: underline;">Termos de Uso</a> e <a href="privacidade.html" target="_blank" style="color: var(--lp-primary); text-decoration: underline;">Política de Privacidade (LGPD)</a>.
@@ -534,9 +588,13 @@
       <div class="lp-footer-grid">
         <div>
           <img src="assets/img/logo-leadry.png" alt="Leadry" class="lp-footer-logo">
-          <p style="font-size: 0.9rem; max-width: 340px;">
+          <p style="font-size: 0.9rem; max-width: 360px;">
             Seus clientes, pedidos e estoque em total sintonia. Plataforma SaaS Multi-Tenant com isolamento completo de dados por empresa.
           </p>
+          <div class="lp-footer-company">
+            <strong>LEADRY DESENVOLVIMENTO DE SOFTWARE SOB ENCOMENDA LTDA</strong><br>
+            CNPJ: 70.564.478/0001-20
+          </div>
         </div>
 
         <div>
@@ -607,6 +665,74 @@
         });
       });
     }
+
+    // Abas interativas das telas reais do sistema
+    (function inicializarVitrineTelas() {
+      const tabs = Array.from(document.querySelectorAll('[data-showcase-tab]'));
+      const img = document.getElementById('lpShowcaseImg');
+      const caption = document.getElementById('lpShowcaseCaption');
+      const panel = document.getElementById('lpShowcasePanel');
+      if (!tabs.length || !img || !caption) return;
+
+      tabs.forEach(tab => {
+        const src = tab.getAttribute('data-image');
+        if (src) {
+          const pre = new Image();
+          pre.src = src;
+        }
+      });
+
+      let timer = null;
+      function ativarAba(alvo) {
+        const novoSrc = alvo.getAttribute('data-image');
+        const novoAlt = alvo.getAttribute('data-alt') || '';
+        const novaLegenda = alvo.getAttribute('data-caption') || '';
+        const novaLargura = alvo.getAttribute('data-width');
+        const novaAltura = alvo.getAttribute('data-height');
+
+        tabs.forEach(t => {
+          const ativo = t === alvo;
+          t.classList.toggle('active', ativo);
+          t.setAttribute('aria-selected', ativo ? 'true' : 'false');
+          t.setAttribute('tabindex', ativo ? '0' : '-1');
+        });
+
+        if (panel && alvo.id) panel.setAttribute('aria-labelledby', alvo.id);
+        if (img.getAttribute('src') === novoSrc) return;
+
+        if (timer) clearTimeout(timer);
+        img.classList.add('is-switching');
+        caption.classList.add('is-switching');
+
+        timer = setTimeout(() => {
+          img.setAttribute('src', novoSrc);
+          img.setAttribute('alt', novoAlt);
+          if (novaLargura) img.setAttribute('width', novaLargura);
+          if (novaAltura) img.setAttribute('height', novaAltura);
+          caption.textContent = novaLegenda;
+          requestAnimationFrame(() => {
+            img.classList.remove('is-switching');
+            caption.classList.remove('is-switching');
+          });
+        }, 150);
+      }
+
+      tabs.forEach((tab, idx) => {
+        tab.addEventListener('click', () => ativarAba(tab));
+        tab.addEventListener('keydown', e => {
+          let prox = null;
+          if (e.key === 'ArrowRight') prox = (idx + 1) % tabs.length;
+          else if (e.key === 'ArrowLeft') prox = (idx - 1 + tabs.length) % tabs.length;
+          else if (e.key === 'Home') prox = 0;
+          else if (e.key === 'End') prox = tabs.length - 1;
+          if (prox !== null) {
+            e.preventDefault();
+            tabs[prox].focus();
+            ativarAba(tabs[prox]);
+          }
+        });
+      });
+    })();
 
     // Pré-seleciona plano e rola para o formulário de demonstração
     function selecionarPlanoDemo(nomePlano) {
