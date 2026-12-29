@@ -34,8 +34,15 @@
   <!-- Favicon Oficial -->
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
 
+  <!-- Fontes Google (carregamento não-bloqueante para evitar CLS e cadeia crítica) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Outfit:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Outfit:wght@500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Outfit:wght@500;600;700;800&display=swap"></noscript>
+
   <!-- Estilos da Landing Page -->
-  <link rel="stylesheet" href="assets/css/landing.css?v=1.14.0">
+  <link rel="stylesheet" href="assets/css/landing.css?v=1.15.0">
 
   <!-- Dados Estruturados (SEO & Busca por IA) -->
   <script type="application/ld+json">
@@ -250,7 +257,7 @@
   <header class="lp-header">
     <div class="lp-container lp-header-inner">
       <a href="#inicio" class="lp-brand" aria-label="Leadry Página Inicial">
-        <img src="assets/img/logo-leadry.png" alt="Leadry — CRM, Pedidos e Estoque">
+        <img src="assets/img/logo-leadry.png" alt="Leadry — CRM, Pedidos e Estoque" width="420" height="122" decoding="async">
       </a>
 
       <nav class="lp-nav" aria-label="Navegação principal">
@@ -871,7 +878,7 @@
     <div class="lp-container">
       <div class="lp-footer-grid">
         <div>
-          <img src="assets/img/logo-leadry.png" alt="Leadry" class="lp-footer-logo">
+          <img src="assets/img/logo-leadry.png" alt="Leadry" width="420" height="122" loading="lazy" decoding="async" class="lp-footer-logo">
           <p style="font-size: 0.9rem; max-width: 360px;">
             Seus clientes, pedidos e estoque em total sintonia. Plataforma SaaS Multi-Tenant com isolamento completo de dados por empresa.
           </p>

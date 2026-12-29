@@ -1,7 +1,23 @@
 /* ============================================================================
    LEADRY — Landing Page Comercial (Design System Oficial: Crescimento & Fluidez)
    ============================================================================ */
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Outfit:wght@500;600;700;800&display=swap');
+@font-face {
+  font-family: 'Outfit Fallback';
+  src: local('Arial');
+  size-adjust: 101%;
+  ascent-override: 98%;
+  descent-override: 25%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'DM Sans Fallback';
+  src: local('Arial');
+  size-adjust: 100%;
+  ascent-override: 99%;
+  descent-override: 26%;
+  line-gap-override: 0%;
+}
 
 :root {
   --lp-primary: #059669;
@@ -25,8 +41,8 @@
   --lp-radius-btn: 12px;
   --lp-shadow-card: 0 4px 20px -2px rgba(6, 78, 59, 0.06);
   --lp-shadow-lg: 0 20px 45px -12px rgba(6, 78, 59, 0.14);
-  --lp-font-head: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
-  --lp-font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --lp-font-head: 'Outfit', 'Outfit Fallback', -apple-system, BlinkMacSystemFont, sans-serif;
+  --lp-font-body: 'DM Sans', 'DM Sans Fallback', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 *, *::before, *::after {
@@ -1011,6 +1027,7 @@ h1, h2, h3, h4 {
 
 .lp-footer-logo {
   height: 36px;
+  width: auto;
   filter: brightness(0) invert(1);
   margin-bottom: 0.85rem;
 }
