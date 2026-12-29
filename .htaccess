@@ -8,9 +8,10 @@ DirectoryIndex index.html
     Deny from all
 </FilesMatch>
 
-# Tipo MIME UTF-8 para llms.txt (também servido em negociação Accept: text/markdown)
+# Tipo MIME Markdown UTF-8 para llms.txt (também servido em negociação Accept: text/markdown)
 <Files "llms.txt">
-    ForceType "text/markdown; charset=utf-8"
+    ForceType text/markdown
+    AddDefaultCharset UTF-8
 </Files>
 
 # Compressão Gzip (mod_deflate)
@@ -40,7 +41,7 @@ DirectoryIndex index.html
     </FilesMatch>
     <FilesMatch "\.html$">
         Header set Cache-Control "public, max-age=300, must-revalidate"
-        Header add Link "<https://www.leadry.com.br/llms.txt>; rel=\"alternate\"; type=\"text/markdown\"; title=\"Leadry LLMs Summary\""
+        Header add Link '<https://www.leadry.com.br/llms.txt>; rel="alternate"; type="text/markdown"; title="Leadry LLMs Summary"'
         Header append Vary "Accept"
     </FilesMatch>
     <Files "llms.txt">
@@ -75,5 +76,5 @@ DirectoryIndex index.html
 
     # Serve versão Markdown (llms.txt) quando um agente envia Accept: text/markdown na página inicial
     RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
-    RewriteRule ^$ llms.txt [L]
+    RewriteRule ^$ llms.txt [L,T=text/markdown]
 </IfModule>
