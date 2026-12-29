@@ -358,7 +358,7 @@ function gerarTemplateConfirmacaoAlteracaoSenha($nomeUsuario, $nomeEmpresa) {
 }
 
 /**
- * Gera template HTML de novo lead comercial vindo da Landing Page (www.leadry.com.br)
+ * Gera template HTML de novo lead comercial vindo da Landing Page (leadry.com.br)
  */
 function gerarTemplateLeadComercial(array $lead) {
     $nome     = htmlspecialchars((string)($lead['nome'] ?? ''), ENT_QUOTES, 'UTF-8');
@@ -410,7 +410,7 @@ function gerarTemplateLeadComercial(array $lead) {
           <div style='text-align:center;'>{$btnWppHtml}</div>
         </div>
         <div style='padding:16px 24px; text-align:center; font-size:12px; color:#94a3b8; background:#f8fafc; border-top:1px solid #f1f5f9;'>
-          Recebido em {$dataHora} via www.leadry.com.br
+          Recebido em {$dataHora} via leadry.com.br
         </div>
       </div>
     </body>

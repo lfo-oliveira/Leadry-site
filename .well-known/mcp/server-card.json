@@ -4,16 +4,16 @@
   "version": "1.0.0",
   "title": "Leadry CRM — Public MCP Server",
   "description": "Servidor MCP público somente leitura do Leadry CRM para consultar visão geral do produto, segmentos atendidos, planos e preços em BRL, canais oficiais de contato e resumo llms.txt.",
-  "websiteUrl": "https://www.leadry.com.br/",
+  "websiteUrl": "https://leadry.com.br/",
   "serverInfo": {
     "name": "br.com.leadry/public-info",
     "version": "1.0.0"
   },
   "transport": {
     "type": "streamable-http",
-    "endpoint": "https://www.leadry.com.br/mcp"
+    "endpoint": "https://leadry.com.br/mcp"
   },
-  "endpoint": "https://www.leadry.com.br/mcp",
+  "endpoint": "https://leadry.com.br/mcp",
   "supportedProtocolVersions": [
     "2025-03-26",
     "2024-11-05"
@@ -21,7 +21,7 @@
   "remotes": [
     {
       "transport": "streamable-http",
-      "url": "https://www.leadry.com.br/mcp"
+      "url": "https://leadry.com.br/mcp"
     }
   ],
   "capabilities": {

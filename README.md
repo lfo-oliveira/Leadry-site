@@ -1,8 +1,8 @@
-# Leadry — Site Institucional (`www.leadry.com.br`)
+# Leadry — Site Institucional (`leadry.com.br`)
 
 Repositório exclusivo da Landing Page institucional, páginas legais (Termos de Uso e Privacidade LGPD) e captura de leads comerciais do **Leadry**.
 
-- **Site institucional:** https://www.leadry.com.br/
+- **Site institucional:** https://leadry.com.br/
 - **Aplicação SaaS (repositório separado `lfo-oliveira/Leadry`):** https://app.leadry.com.br/
 
 ## Estrutura

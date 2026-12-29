@@ -47,8 +47,8 @@ DirectoryIndex index.html
     </FilesMatch>
     <FilesMatch "\.html$">
         Header set Cache-Control "public, max-age=300, must-revalidate"
-        Header add Link '<https://www.leadry.com.br/llms.txt>; rel="alternate"; type="text/markdown"; title="Leadry LLMs Summary"'
-        Header add Link '<https://www.leadry.com.br/.well-known/mcp/server-card.json>; rel="describedby"; type="application/json"; title="Leadry MCP Server Card"'
+        Header add Link '<https://leadry.com.br/llms.txt>; rel="alternate"; type="text/markdown"; title="Leadry LLMs Summary"'
+        Header add Link '<https://leadry.com.br/.well-known/mcp/server-card.json>; rel="describedby"; type="application/json"; title="Leadry MCP Server Card"'
         Header append Vary "Accept"
     </FilesMatch>
     <Files "llms.txt">
@@ -75,15 +75,15 @@ DirectoryIndex index.html
     # Força HTTPS (compatível com proxy reverso / hCDN da Hostinger)
     RewriteCond %{HTTPS} !=on
     RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
-    RewriteRule ^ https://www.leadry.com.br%{REQUEST_URI} [R=301,L]
+    RewriteRule ^ https://leadry.com.br%{REQUEST_URI} [R=301,L]
 
-    # Força domínio canônico com www (evita duplicidade leadry.com.br vs www.leadry.com.br)
-    RewriteCond %{HTTP_HOST} ^leadry\.com\.br$ [NC]
-    RewriteRule ^ https://www.leadry.com.br%{REQUEST_URI} [R=301,L]
+    # Força domínio canônico sem www (evita duplicidade www.leadry.com.br vs leadry.com.br)
+    RewriteCond %{HTTP_HOST} ^www\.leadry\.com\.br$ [NC]
+    RewriteRule ^ https://leadry.com.br%{REQUEST_URI} [R=301,L]
 
     # Redireciona /index.html para /
     RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
-    RewriteRule ^index\.html$ https://www.leadry.com.br/ [R=301,L]
+    RewriteRule ^index\.html$ https://leadry.com.br/ [R=301,L]
 
     # Endpoint público MCP (Streamable HTTP JSON-RPC 2.0)
     RewriteRule ^mcp/?$ api/mcp.php [L,QSA]

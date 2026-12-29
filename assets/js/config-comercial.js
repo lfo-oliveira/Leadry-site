@@ -4,7 +4,7 @@
  */
 window.LEADRY_COMERCIAL = Object.freeze({
   marca: 'Leadry',
-  dominio: 'https://www.leadry.com.br',
+  dominio: 'https://leadry.com.br',
   emailComercial: 'contato@leadry.com.br',
   whatsappNumero: '5516996189596',
   whatsappFormatado: '(16) 99618-9596',

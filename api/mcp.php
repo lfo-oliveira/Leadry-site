@@ -1,7 +1,7 @@
 <?php
 /**
  * LEADRY — Servidor MCP Público (Streamable HTTP / JSON-RPC 2.0)
- * Exposto em https://www.leadry.com.br/mcp via .htaccess.
+ * Exposto em https://leadry.com.br/mcp via .htaccess.
  * Fornece ferramentas e recursos públicos somente leitura sobre o Leadry CRM.
  */
 
@@ -26,9 +26,9 @@ if ($method === 'GET') {
         'version' => '1.0.0',
         'title' => 'Leadry CRM — Public MCP Server',
         'transport' => 'streamable-http',
-        'endpoint' => 'https://www.leadry.com.br/mcp',
-        'serverCard' => 'https://www.leadry.com.br/.well-known/mcp/server-card.json',
-        'documentation' => 'https://www.leadry.com.br/llms.txt',
+        'endpoint' => 'https://leadry.com.br/mcp',
+        'serverCard' => 'https://leadry.com.br/.well-known/mcp/server-card.json',
+        'documentation' => 'https://leadry.com.br/llms.txt',
     ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
     exit;
 }
@@ -93,7 +93,7 @@ function mcpError($id, int $code, string $message): void {
 $leadryData = [
     'overview' => [
         'produto' => 'Leadry',
-        'site' => 'https://www.leadry.com.br/',
+        'site' => 'https://leadry.com.br/',
         'app' => 'https://app.leadry.com.br/login.html',
         'resumo' => 'Plataforma SaaS brasileira que integra CRM Kanban, orçamentos e pedidos em PDF, controle de estoque transacional (ACID), financeiro com fluxo de caixa e DRE simplificada, extensão para WhatsApp Web com Timeline 360°, agenda de visitas, comissões e pós-venda NPS.',
         'segmentos' => [
@@ -173,12 +173,12 @@ $leadryData = [
         'instagram' => 'https://www.instagram.com/leadry_crm/',
         'chrome_web_store' => 'https://chromewebstore.google.com/detail/leadry-crm-%E2%80%94-whatsapp-syn/falhnibananjeoiabijmegfjebcejckc',
         'paginas' => [
-            'home' => 'https://www.leadry.com.br/',
-            'sobre' => 'https://www.leadry.com.br/sobre.html',
-            'contato' => 'https://www.leadry.com.br/contato.html',
-            'termos' => 'https://www.leadry.com.br/termos.html',
-            'privacidade' => 'https://www.leadry.com.br/privacidade.html',
-            'llms' => 'https://www.leadry.com.br/llms.txt',
+            'home' => 'https://leadry.com.br/',
+            'sobre' => 'https://leadry.com.br/sobre.html',
+            'contato' => 'https://leadry.com.br/contato.html',
+            'termos' => 'https://leadry.com.br/termos.html',
+            'privacidade' => 'https://leadry.com.br/privacidade.html',
+            'llms' => 'https://leadry.com.br/llms.txt',
         ],
     ],
 ];
@@ -277,7 +277,7 @@ switch ($rpcMethod) {
             mcpError($id, -32602, "Unknown resource URI: {$uri}");
         }
         $llmsPath = dirname(__DIR__) . '/llms.txt';
-        $text = is_readable($llmsPath) ? (file_get_contents($llmsPath) ?: '') : '# Leadry\nhttps://www.leadry.com.br/';
+        $text = is_readable($llmsPath) ? (file_get_contents($llmsPath) ?: '') : '# Leadry\nhttps://leadry.com.br/';
         mcpSuccess($id, [
             'contents' => [
                 [

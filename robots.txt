@@ -54,4 +54,4 @@ Allow: /
 Disallow: /api/
 Disallow: /config/
 
-Sitemap: https://www.leadry.com.br/sitemap.xml
+Sitemap: https://leadry.com.br/sitemap.xml

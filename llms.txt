@@ -4,7 +4,7 @@
 
 ## Resumo do Produto
 
-O **Leadry** (`https://www.leadry.com.br/`) é um sistema online (SaaS Multi-Tenant com isolamento completo de dados por empresa) projetado para empresas de **vendas consultivas, operações sob encomenda e comércio** no Brasil.
+O **Leadry** (`https://leadry.com.br/`) é um sistema online (SaaS Multi-Tenant com isolamento completo de dados por empresa) projetado para empresas de **vendas consultivas, operações sob encomenda e comércio** no Brasil.
 
 Principais diferenciais:
 - 100% online no computador e celular.
@@ -40,13 +40,13 @@ Principais diferenciais:
 
 ## Páginas e Links Oficiais
 
-- [Site Institucional e Planos](https://www.leadry.com.br/): Apresentação completa do Leadry, telas reais, planos e agendamento de demonstração.
-- [Sobre o Leadry](https://www.leadry.com.br/sobre.html): Quem somos, missão, segmentos atendidos e identificação da empresa.
-- [Contato e Demonstração](https://www.leadry.com.br/contato.html): Canais oficiais de contato comercial, suporte, DPO (LGPD) e formulário de demonstração.
+- [Site Institucional e Planos](https://leadry.com.br/): Apresentação completa do Leadry, telas reais, planos e agendamento de demonstração.
+- [Sobre o Leadry](https://leadry.com.br/sobre.html): Quem somos, missão, segmentos atendidos e identificação da empresa.
+- [Contato e Demonstração](https://leadry.com.br/contato.html): Canais oficiais de contato comercial, suporte, DPO (LGPD) e formulário de demonstração.
 - [Área do Cliente (App SaaS)](https://app.leadry.com.br/login.html): Acesso ao sistema para empresas assinantes.
-- [Termos de Uso](https://www.leadry.com.br/termos.html): Condições gerais de licenciamento, escopo operacional e uso da plataforma.
-- [Política de Privacidade (LGPD)](https://www.leadry.com.br/privacidade.html): Informações sobre tratamento de dados pessoais, segurança multi-tenant e privacidade da extensão Chrome.
-- [MCP Server Card](https://www.leadry.com.br/.well-known/mcp/server-card.json): Metadados do servidor MCP público somente leitura (`https://www.leadry.com.br/mcp`).
+- [Termos de Uso](https://leadry.com.br/termos.html): Condições gerais de licenciamento, escopo operacional e uso da plataforma.
+- [Política de Privacidade (LGPD)](https://leadry.com.br/privacidade.html): Informações sobre tratamento de dados pessoais, segurança multi-tenant e privacidade da extensão Chrome.
+- [MCP Server Card](https://leadry.com.br/.well-known/mcp/server-card.json): Metadados do servidor MCP público somente leitura (`https://leadry.com.br/mcp`).
 - [Extensão Chrome — Leadry CRM WhatsApp Sync](https://chromewebstore.google.com/detail/leadry-crm-%E2%80%94-whatsapp-syn/falhnibananjeoiabijmegfjebcejckc): Extensão oficial na Chrome Web Store.
 - [Instagram Oficial (@leadry_crm)](https://www.instagram.com/leadry_crm/): Novidades e conteúdos oficiais do Leadry.
 
