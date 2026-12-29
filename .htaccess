@@ -8,14 +8,19 @@ DirectoryIndex index.html
     Deny from all
 </FilesMatch>
 
+# Tipo MIME UTF-8 para llms.txt (também servido em negociação Accept: text/markdown)
+<Files "llms.txt">
+    ForceType "text/markdown; charset=utf-8"
+</Files>
+
 # Compressão Gzip (mod_deflate)
 <IfModule mod_deflate.c>
-    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css
+    AddOutputFilterByType DEFLATE text/html text/plain text/markdown text/xml text/css
     AddOutputFilterByType DEFLATE application/javascript application/x-javascript text/javascript
     AddOutputFilterByType DEFLATE application/json image/svg+xml
 </IfModule>
 
-# Cache HTTP para ativos estáticos
+# Cache HTTP para ativos estáticos e HTML institucional
 <IfModule mod_expires.c>
     ExpiresActive On
     ExpiresByType text/css "access plus 30 days"
@@ -25,22 +30,50 @@ DirectoryIndex index.html
     ExpiresByType image/jpeg "access plus 60 days"
     ExpiresByType image/webp "access plus 60 days"
     ExpiresByType image/svg+xml "access plus 60 days"
-    ExpiresByType text/html "access plus 0 seconds"
+    ExpiresByType text/markdown "access plus 1 hour"
+    ExpiresByType text/html "access plus 5 minutes"
 </IfModule>
 
 <IfModule mod_headers.c>
     <FilesMatch "\.(css|js|png|jpg|jpeg|webp|svg|woff2)$">
         Header set Cache-Control "public, max-age=2592000"
     </FilesMatch>
-    <FilesMatch "\.(html|php)$">
+    <FilesMatch "\.html$">
+        Header set Cache-Control "public, max-age=300, must-revalidate"
+        Header add Link "<https://www.leadry.com.br/llms.txt>; rel=\"alternate\"; type=\"text/markdown\"; title=\"Leadry LLMs Summary\""
+        Header append Vary "Accept"
+    </FilesMatch>
+    <Files "llms.txt">
+        Header set Cache-Control "public, max-age=3600, must-revalidate"
+        Header append Vary "Accept"
+    </Files>
+    <FilesMatch "\.php$">
         Header set Cache-Control "no-cache, must-revalidate"
     </FilesMatch>
 </IfModule>
 
-# Redireciona favoritos antigos do sistema SaaS para o subdomínio oficial app.leadry.com.br
+# Redirecionamentos canônicos e negociação de conteúdo para agentes de IA
 <IfModule mod_rewrite.c>
     RewriteEngine On
 
+    # Redireciona favoritos antigos do sistema SaaS para o subdomínio oficial app.leadry.com.br
     RewriteCond %{HTTP_HOST} ^(www\.)?leadry\.com\.br$ [NC]
     RewriteRule ^(login|dashboard)\.html$ https://app.leadry.com.br/$1.html [R=301,L,QSA]
+
+    # Força HTTPS (compatível com proxy reverso / hCDN da Hostinger)
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+    RewriteRule ^ https://www.leadry.com.br%{REQUEST_URI} [R=301,L]
+
+    # Força domínio canônico com www (evita duplicidade leadry.com.br vs www.leadry.com.br)
+    RewriteCond %{HTTP_HOST} ^leadry\.com\.br$ [NC]
+    RewriteRule ^ https://www.leadry.com.br%{REQUEST_URI} [R=301,L]
+
+    # Redireciona /index.html para /
+    RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+    RewriteRule ^index\.html$ https://www.leadry.com.br/ [R=301,L]
+
+    # Serve versão Markdown (llms.txt) quando um agente envia Accept: text/markdown na página inicial
+    RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+    RewriteRule ^$ llms.txt [L]
 </IfModule>

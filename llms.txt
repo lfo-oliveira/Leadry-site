@@ -1,0 +1,56 @@
+# Leadry
+
+> Plataforma SaaS brasileira de gestão comercial que integra CRM Kanban, orçamentos e pedidos em PDF, controle de estoque transacional (ACID), financeiro com fluxo de caixa, extensão para WhatsApp Web com Timeline 360°, agenda de visitas, comissões e pós-venda NPS em um só lugar.
+
+## Resumo do Produto
+
+O **Leadry** (`https://www.leadry.com.br/`) é um sistema online (SaaS Multi-Tenant com isolamento completo de dados por empresa) projetado para empresas de **vendas consultivas, operações sob encomenda e comércio** no Brasil.
+
+Principais diferenciais:
+- 100% online no computador e celular.
+- Sem taxa por mensagem no WhatsApp (cada vendedor usa o próprio WhatsApp Web integrado via extensão oficial do Chrome).
+- Ao aprovar um orçamento em 1 clique, o sistema baixa o estoque automaticamente, lança as parcelas no financeiro, calcula comissões e avança o cliente no funil.
+- Importação rápida de clientes e produtos via planilhas Excel/CSV.
+
+## Segmentos Atendidos
+
+- Móveis Planejados & Marcenarias
+- Revestimentos, Portas & Acabamentos
+- Vidraçarias, Esquadrias & Marmorarias
+- Comércio, Lojas & Distribuidoras
+- Prestadores de Serviço & Instalações
+- Oficinas, Estúdios & Assistências Técnicas
+
+## Funcionalidades Principais
+
+- **Funil CRM (Kanban) & Follow-up:** arraste leads entre etapas, acompanhe o termômetro de esfriamento automático e receba alertas de orçamentos parados há mais de 3 dias.
+- **Propostas em PDF & Romaneio:** orçamentos em PDF A4 com logotipo da empresa, parcelamento detalhado (sinal + saldo), envio formatado no WhatsApp e romaneio técnico de entrega/montagem sem valores.
+- **Estoque Transacional (ACID):** baixa automática ao aprovar pedidos, estorno ao cancelar, alertas de estoque mínimo, controle de peso líquido/bruto e central de reposição com cotação via WhatsApp do fornecedor.
+- **Financeiro, Fluxo de Caixa & DRE:** contas a receber geradas automaticamente pelas parcelas do pedido, contas a pagar, saldo consolidado por conta/caixa, relatórios gerenciais, Curva ABC e DRE simplificada.
+- **Extensão WhatsApp Web + Timeline 360°:** extensão oficial para Google Chrome (*Leadry CRM — WhatsApp Sync*) para cadastrar contatos em 1 clique e sincronizar conversas sob demanda na linha do tempo do cliente.
+- **Agenda & Visitas Técnicas:** agendamento de medições, reuniões, entregas e montagens com exportação para Google Agenda / `.ics` e confirmação via WhatsApp.
+- **Tabelas de Preço, Trava de Desconto & Comissões:** tabelas diferenciadas (Varejo, Atacado, Parceiros), limite máximo de desconto por vendedor, proteção do preço de custo e liquidação mensal de comissões.
+- **Pós-Venda, Vistoria & NPS:** aceite de entrega (aprovado ou com ressalvas), pesquisa de satisfação NPS no painel e coleta de depoimentos.
+
+## Planos e Preços (em Reais — BRL)
+
+- **Plano Básico — R$ 89,90/mês:** até 2 usuários ativos e 300 produtos ativos. Inclui Funil CRM Kanban, cadastro de clientes e fornecedores (PF/PJ), catálogo com estoque ACID, orçamentos e pedidos em PDF com logo, envio pelo WhatsApp, alertas de estoque mínimo e follow-up, e importação CSV/Excel.
+- **Plano Profissional — R$ 179,90/mês (Mais Escolhido):** até 6 usuários ativos e 2.000 produtos ativos. Inclui tudo do Básico + Financeiro completo (Contas a Receber, Pagar e Fluxo de Caixa), Extensão WhatsApp Web + Timeline 360°, tabelas de preço e trava de desconto, comissões, agenda de visitas com Google Agenda/.ics, romaneio sem valores + pós-venda NPS e central de reposição com fornecedores.
+- **Plano Enterprise — R$ 315,99/mês:** usuários e produtos ilimitados. Inclui tudo do Profissional + perfis de equipe (Admin, Gerente, Estoque, Vendedor), implantação assistida, migração guiada de planilhas, treinamento ao vivo, suporte prioritário via WhatsApp e prioridade no roadmap.
+
+## Páginas e Links Oficiais
+
+- [Site Institucional e Planos](https://www.leadry.com.br/): Apresentação completa do Leadry, telas reais, planos e agendamento de demonstração.
+- [Área do Cliente (App SaaS)](https://app.leadry.com.br/login.html): Acesso ao sistema para empresas assinantes.
+- [Termos de Uso](https://www.leadry.com.br/termos.html): Condições gerais de licenciamento, escopo operacional e uso da plataforma.
+- [Política de Privacidade (LGPD)](https://www.leadry.com.br/privacidade.html): Informações sobre tratamento de dados pessoais, segurança multi-tenant e privacidade da extensão Chrome.
+- [Extensão Chrome — Leadry CRM WhatsApp Sync](https://chromewebstore.google.com/detail/leadry-crm-%E2%80%94-whatsapp-syn/falhnibananjeoiabijmegfjebcejckc): Extensão oficial na Chrome Web Store.
+- [Instagram Oficial (@leadry_crm)](https://www.instagram.com/leadry_crm/): Novidades e conteúdos oficiais do Leadry.
+
+## Dados da Empresa e Contato
+
+- **Razão Social:** LEADRY DESENVOLVIMENTO DE SOFTWARE SOB ENCOMENDA LTDA
+- **CNPJ:** 70.564.478/0001-20
+- **Sede:** Araraquara — SP, Brasil
+- **E-mail Comercial e DPO (LGPD):** contato@leadry.com.br
+- **WhatsApp Comercial:** +55 (16) 99618-9596 (`https://wa.me/5516996189596`)

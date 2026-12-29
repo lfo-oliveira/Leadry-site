@@ -1125,6 +1125,26 @@ h1, h2, h3, h4 {
   margin: 0 auto;
 }
 
+.lp-showcase-panel {
+  display: none;
+  animation: lpFadeIn 0.22s ease;
+}
+
+.lp-showcase-panel.active {
+  display: block;
+}
+
+@keyframes lpFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .lp-showcase-figure {
   margin: 0;
 }
@@ -1141,12 +1161,6 @@ h1, h2, h3, h4 {
   width: 100%;
   height: auto;
   display: block;
-  transition: opacity 0.2s ease, transform 0.2s ease;
-}
-
-.lp-showcase-img.is-switching {
-  opacity: 0;
-  transform: translateY(6px);
 }
 
 .lp-showcase-caption {
@@ -1154,11 +1168,83 @@ h1, h2, h3, h4 {
   text-align: center;
   font-size: 0.94rem;
   color: var(--lp-muted);
-  transition: opacity 0.2s ease;
 }
 
-.lp-showcase-caption.is-switching {
-  opacity: 0;
+/* ============================================================================
+   PERGUNTAS FREQUENTES (FAQ)
+   ============================================================================ */
+.lp-faq-list {
+  max-width: 860px;
+  margin: 0 auto;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.lp-faq-item {
+  background: var(--lp-surface);
+  border: 1px solid var(--lp-border);
+  border-radius: var(--lp-radius-card);
+  box-shadow: var(--lp-shadow-card);
+  overflow: hidden;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lp-faq-item[open] {
+  border-color: #6EE7B7;
+  box-shadow: 0 10px 26px -10px rgba(6, 78, 59, 0.12);
+}
+
+.lp-faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 1.15rem 1.4rem;
+  font-family: var(--lp-font-head);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--lp-dark);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.lp-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.lp-faq-item summary::after {
+  content: '+';
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--lp-primary-soft);
+  color: var(--lp-primary-hover);
+  font-size: 1.15rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.lp-faq-item[open] summary::after {
+  content: '−';
+  background: var(--lp-primary);
+  color: #FFFFFF;
+}
+
+.lp-faq-answer {
+  padding: 0 1.4rem 1.25rem;
+  font-size: 0.94rem;
+  color: var(--lp-body);
+  line-height: 1.65;
+  border-top: 1px solid #F1F5F9;
+  padding-top: 0.95rem;
+}
+
+.lp-faq-answer p {
+  margin: 0;
 }
 
 /* ============================================================================

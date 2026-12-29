@@ -9,6 +9,7 @@
   <meta name="keywords" content="CRM, gestão de pedidos, controle de estoque, orçamento PDF, WhatsApp CRM, móveis planejados, comércio, vendas consultivas, SaaS, Leadry">
   <meta name="theme-color" content="#059669">
   <link rel="canonical" href="https://www.leadry.com.br/">
+  <link rel="alternate" type="text/markdown" href="https://www.leadry.com.br/llms.txt" title="Leadry LLMs Summary">
 
   <!-- Open Graph / WhatsApp & Redes Sociais -->
   <meta property="og:type" content="website">
@@ -17,38 +18,225 @@
   <meta property="og:url" content="https://www.leadry.com.br/">
   <meta property="og:title" content="Leadry — Seus clientes, pedidos e estoque em total sintonia">
   <meta property="og:description" content="CRM Kanban, propostas em PDF com sua marca, baixa automática de estoque, fluxo de caixa, comissões e extensão para WhatsApp Web em uma única plataforma.">
-  <meta property="og:image" content="https://www.leadry.com.br/assets/img/logo-leadry.png">
+  <meta property="og:image" content="https://www.leadry.com.br/assets/img/hero-kanban-real.png">
+  <meta property="og:image:width" content="1894">
+  <meta property="og:image:height" content="920">
+  <meta property="og:image:alt" content="Painel comercial CRM Kanban do Leadry com alertas de follow-up no WhatsApp">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Leadry — CRM, Pedidos, Estoque e Financeiro">
   <meta name="twitter:description" content="Organize suas vendas do primeiro contato no WhatsApp até a entrega e pós-venda NPS.">
-  <meta name="twitter:image" content="https://www.leadry.com.br/assets/img/logo-leadry.png">
+  <meta name="twitter:image" content="https://www.leadry.com.br/assets/img/hero-kanban-real.png">
 
   <!-- Favicon Oficial -->
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
 
   <!-- Estilos da Landing Page -->
-  <link rel="stylesheet" href="assets/css/landing.css?v=1.13.2">
+  <link rel="stylesheet" href="assets/css/landing.css?v=1.14.0">
 
-  <!-- Dados Estruturados (SEO) -->
+  <!-- Dados Estruturados (SEO & Busca por IA) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Leadry",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Web",
-    "url": "https://www.leadry.com.br/",
-    "description": "Plataforma SaaS de CRM, gestão de orçamentos e pedidos, controle de estoque transacional, financeiro e integração com WhatsApp Web.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "LEADRY DESENVOLVIMENTO DE SOFTWARE SOB ENCOMENDA LTDA",
-      "taxID": "70.564.478/0001-20",
-      "url": "https://www.leadry.com.br/",
-      "email": "contato@leadry.com.br",
-      "telephone": "+55-16-99618-9596"
-    }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.leadry.com.br/#organization",
+        "name": "Leadry",
+        "legalName": "LEADRY DESENVOLVIMENTO DE SOFTWARE SOB ENCOMENDA LTDA",
+        "taxID": "70.564.478/0001-20",
+        "url": "https://www.leadry.com.br/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.leadry.com.br/assets/img/logo-leadry.png",
+          "width": 420,
+          "height": 122
+        },
+        "email": "contato@leadry.com.br",
+        "telephone": "+55-16-99618-9596",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Araraquara",
+          "addressRegion": "SP",
+          "addressCountry": "BR"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "telephone": "+55-16-99618-9596",
+          "email": "contato@leadry.com.br",
+          "areaServed": "BR",
+          "availableLanguage": "Portuguese"
+        },
+        "sameAs": [
+          "https://www.instagram.com/leadry_crm/",
+          "https://chromewebstore.google.com/detail/leadry-crm-%E2%80%94-whatsapp-syn/falhnibananjeoiabijmegfjebcejckc"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.leadry.com.br/#website",
+        "name": "Leadry",
+        "url": "https://www.leadry.com.br/",
+        "inLanguage": "pt-BR",
+        "publisher": {
+          "@id": "https://www.leadry.com.br/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://www.leadry.com.br/#software",
+        "name": "Leadry",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "CRM, Gestão de Orçamentos, Pedidos, Estoque e Financeiro",
+        "operatingSystem": "Web, Chrome",
+        "inLanguage": "pt-BR",
+        "url": "https://www.leadry.com.br/",
+        "image": "https://www.leadry.com.br/assets/img/hero-kanban-real.png",
+        "screenshot": [
+          "https://www.leadry.com.br/assets/img/hero-kanban-real.png",
+          "https://www.leadry.com.br/assets/img/demo-timeline-whatsapp.png",
+          "https://www.leadry.com.br/assets/img/demo-bi-dre.png",
+          "https://www.leadry.com.br/assets/img/demo-financeiro-caixa.png"
+        ],
+        "description": "Plataforma SaaS brasileira de CRM Kanban, emissão de orçamentos e pedidos em PDF, controle de estoque transacional (ACID), financeiro com fluxo de caixa e DRE simplificada, extensão para WhatsApp Web com Timeline 360°, agenda de visitas, comissões e pós-venda NPS.",
+        "featureList": [
+          "Funil CRM Kanban com termômetro de leads e alertas de follow-up",
+          "Propostas e orçamentos em PDF com logotipo e envio pelo WhatsApp",
+          "Romaneio técnico de entrega e montagem sem valores",
+          "Controle de estoque transacional (ACID) com baixa automática e estorno",
+          "Financeiro com contas a receber, contas a pagar, fluxo de caixa e DRE simplificada",
+          "Relatórios gerenciais de conversão e Curva ABC",
+          "Extensão Chrome para WhatsApp Web com Timeline 360°",
+          "Agenda de visitas técnicas e medições com exportação Google Agenda e .ics",
+          "Tabelas de preço personalizadas, trava de desconto e apuração de comissões",
+          "Pós-venda, termo de vistoria e pesquisa NPS"
+        ],
+        "publisher": {
+          "@id": "https://www.leadry.com.br/#organization"
+        },
+        "provider": {
+          "@id": "https://www.leadry.com.br/#organization"
+        },
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "BRL",
+          "lowPrice": "89.90",
+          "highPrice": "315.99",
+          "offerCount": 3,
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Plano Básico",
+              "description": "Até 2 usuários ativos e 300 produtos ativos. Inclui Funil CRM Kanban, clientes/fornecedores, estoque ACID, orçamentos em PDF e importação CSV/Excel.",
+              "price": "89.90",
+              "priceCurrency": "BRL",
+              "url": "https://www.leadry.com.br/#planos",
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "price": "89.90",
+                "priceCurrency": "BRL",
+                "billingDuration": 1,
+                "unitCode": "MON"
+              }
+            },
+            {
+              "@type": "Offer",
+              "name": "Plano Profissional",
+              "description": "Até 6 usuários ativos e 2.000 produtos ativos. Inclui tudo do Básico + Financeiro completo, Extensão WhatsApp Web + Timeline 360°, tabelas de preço, comissões, agenda, romaneio e pós-venda NPS.",
+              "price": "179.90",
+              "priceCurrency": "BRL",
+              "url": "https://www.leadry.com.br/#planos",
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "price": "179.90",
+                "priceCurrency": "BRL",
+                "billingDuration": 1,
+                "unitCode": "MON"
+              }
+            },
+            {
+              "@type": "Offer",
+              "name": "Plano Enterprise",
+              "description": "Usuários e produtos ilimitados. Inclui tudo do Profissional + perfis avançados, implantação assistida, migração guiada de planilhas, treinamento ao vivo e suporte prioritário via WhatsApp.",
+              "price": "315.99",
+              "priceCurrency": "BRL",
+              "url": "https://www.leadry.com.br/#planos",
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "price": "315.99",
+                "priceCurrency": "BRL",
+                "billingDuration": 1,
+                "unitCode": "MON"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.leadry.com.br/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "O que é o Leadry e para quais empresas ele é indicado?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O Leadry é uma plataforma SaaS brasileira que reúne CRM Kanban, emissão de orçamentos e pedidos em PDF, estoque transacional automático, financeiro com fluxo de caixa, extensão para WhatsApp Web e pós-venda NPS. Foi projetado para empresas de vendas consultivas, operações sob encomenda e comércio, como móveis planejados, marcenarias, vidraçarias, marmorarias, lojas de revestimentos, distribuidoras, oficinas e prestadores de serviço."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Preciso pagar taxa por mensagem ou contratar API oficial do WhatsApp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. O Leadry não cobra taxa por mensagem no WhatsApp. Cada vendedor continua usando o próprio WhatsApp Web e pode utilizar a extensão oficial Leadry CRM — WhatsApp Sync (Chrome Web Store) para cadastrar contatos em 1 clique e sincronizar conversas sob demanda na Linha do Tempo 360° do cliente."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como funciona a baixa automática de estoque ao aprovar um orçamento?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ao aprovar um orçamento em 1 clique no Leadry, o sistema utiliza controle de estoque transacional (ACID) para baixar automaticamente os itens do pedido, lançar as parcelas no contas a receber do financeiro, calcular a comissão do vendedor e mover o card do cliente no funil Kanban. Se um pedido for cancelado, o estoque é estornado com segurança."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quanto custa o Leadry e quais são os limites de cada plano?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O Leadry oferece três planos mensais transparentes: Plano Básico por R$ 89,90/mês (até 2 usuários ativos e 300 produtos ativos), Plano Profissional por R$ 179,90/mês (até 6 usuários ativos e 2.000 produtos ativos, incluindo financeiro completo, extensão WhatsApp Web, comissões, agenda e pós-venda NPS) e Plano Enterprise por R$ 315,99/mês (usuários e produtos ilimitados, implantação assistida, treinamento ao vivo e suporte prioritário)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O Leadry funciona no celular e permite importar planilhas existentes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. O Leadry é 100% online e funciona tanto no computador quanto no celular, sem instalação local. Além disso, todos os planos permitem importar cadastros de clientes e produtos rapidamente via planilhas Excel ou CSV."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O Leadry emite nota fiscal (NF-e / NFC-e)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O foco do Leadry é a gestão comercial e operacional completa (CRM, orçamentos em PDF, pedidos, romaneio, estoque, financeiro, fluxo de caixa, Curva ABC e DRE simplificada). A emissão de obrigações fiscais oficiais (NF-e, NFC-e, NFS-e) e a escrituração contábil permanecem sob responsabilidade da empresa contratante e de sua contabilidade."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como funciona a segurança dos dados e a adequação à LGPD?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O Leadry opera em arquitetura SaaS Multi-Tenant com isolamento lógico estrito dos dados por empresa, criptografia HTTPS/TLS e senhas protegidas por hash seguro. Para atendimento à LGPD, administradores contam com ferramentas nativas para exportar os dados de um titular em JSON e anonimizar dados pessoais preservando a integridade histórica dos pedidos."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -68,7 +256,8 @@
         <a href="#funcionalidades">Funcionalidades</a>
         <a href="#como-funciona">Como Funciona</a>
         <a href="#planos">Planos</a>
-        <a href="#demonstracao">Demonstração</a>
+        <a href="#faq">Dúvidas</a>
+        <a href="#demonstracao">Contato</a>
       </nav>
 
       <div class="lp-header-actions">
@@ -88,7 +277,8 @@
       <a href="#funcionalidades" class="lp-mobile-link">Funcionalidades</a>
       <a href="#como-funciona" class="lp-mobile-link">Como Funciona</a>
       <a href="#planos" class="lp-mobile-link">Planos</a>
-      <a href="#demonstracao" class="lp-mobile-link">Demonstração</a>
+      <a href="#faq" class="lp-mobile-link">Dúvidas Frequentes</a>
+      <a href="#demonstracao" class="lp-mobile-link">Demonstração e Contato</a>
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.65rem; padding-top: 0.4rem;">
         <a href="https://app.leadry.com.br/login.html" class="lp-btn lp-btn-outline">Entrar</a>
         <a href="#demonstracao" class="lp-btn lp-btn-primary">Agendar Demonstração</a>
@@ -263,14 +453,9 @@
             id="lpTabTimeline"
             class="lp-showcase-tab active"
             aria-selected="true"
-            aria-controls="lpShowcasePanel"
+            aria-controls="lpPanelTimeline"
             tabindex="0"
-            data-showcase-tab
-            data-image="assets/img/demo-timeline-whatsapp.png"
-            data-alt="Linha do Tempo 360° com conversas sincronizadas do WhatsApp no Leadry"
-            data-caption="Conversas sincronizadas do WhatsApp, notas e histórico completo centralizados dentro do cadastro do cliente."
-            data-width="1887"
-            data-height="857"
+            data-showcase-tab="lpPanelTimeline"
           >
             💬 WhatsApp &amp; Linha do Tempo 360°
           </button>
@@ -281,14 +466,9 @@
             id="lpTabBi"
             class="lp-showcase-tab"
             aria-selected="false"
-            aria-controls="lpShowcasePanel"
+            aria-controls="lpPanelBi"
             tabindex="-1"
-            data-showcase-tab
-            data-image="assets/img/demo-bi-dre.png"
-            data-alt="Relatórios gerenciais, conversão do funil CRM e DRE simplificada no Leadry"
-            data-caption="Visão gerencial de vendas, conversão do funil CRM, evolução mensal e DRE simplificada."
-            data-width="1879"
-            data-height="848"
+            data-showcase-tab="lpPanelBi"
           >
             📈 Relatórios, Curva ABC &amp; DRE
           </button>
@@ -299,36 +479,68 @@
             id="lpTabFinanceiro"
             class="lp-showcase-tab"
             aria-selected="false"
-            aria-controls="lpShowcasePanel"
+            aria-controls="lpPanelFinanceiro"
             tabindex="-1"
-            data-showcase-tab
-            data-image="assets/img/demo-financeiro-caixa.png"
-            data-alt="Financeiro, contas a pagar, contas a receber e fluxo de caixa consolidado no Leadry"
-            data-caption="Controle de contas a pagar, contas a receber e saldo consolidado por conta/caixa em tempo real."
-            data-width="1903"
-            data-height="867"
+            data-showcase-tab="lpPanelFinanceiro"
           >
             💰 Financeiro &amp; Fluxo de Caixa
           </button>
         </div>
 
-        <div class="lp-showcase-stage" id="lpShowcasePanel" role="tabpanel" aria-labelledby="lpTabTimeline">
-          <figure class="lp-showcase-figure">
-            <div class="lp-showcase-frame">
-              <img
-                id="lpShowcaseImg"
-                src="assets/img/demo-timeline-whatsapp.png"
-                alt="Linha do Tempo 360° com conversas sincronizadas do WhatsApp no Leadry"
-                width="1887"
-                height="857"
-                loading="lazy"
-                class="lp-showcase-img"
-              >
-            </div>
-            <figcaption id="lpShowcaseCaption" class="lp-showcase-caption">
-              Conversas sincronizadas do WhatsApp, notas e histórico completo centralizados dentro do cadastro do cliente.
-            </figcaption>
-          </figure>
+        <div class="lp-showcase-stage">
+          <div class="lp-showcase-panel active" id="lpPanelTimeline" role="tabpanel" aria-labelledby="lpTabTimeline">
+            <figure class="lp-showcase-figure">
+              <div class="lp-showcase-frame">
+                <img
+                  src="assets/img/demo-timeline-whatsapp.png"
+                  alt="Linha do Tempo 360° com conversas sincronizadas do WhatsApp no Leadry"
+                  width="1887"
+                  height="857"
+                  loading="lazy"
+                  class="lp-showcase-img"
+                >
+              </div>
+              <figcaption class="lp-showcase-caption">
+                Conversas sincronizadas do WhatsApp, notas e histórico completo centralizados dentro do cadastro do cliente.
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="lp-showcase-panel" id="lpPanelBi" role="tabpanel" aria-labelledby="lpTabBi" hidden>
+            <figure class="lp-showcase-figure">
+              <div class="lp-showcase-frame">
+                <img
+                  src="assets/img/demo-bi-dre.png"
+                  alt="Relatórios gerenciais, conversão do funil CRM, Curva ABC e DRE simplificada no Leadry"
+                  width="1879"
+                  height="848"
+                  loading="lazy"
+                  class="lp-showcase-img"
+                >
+              </div>
+              <figcaption class="lp-showcase-caption">
+                Visão gerencial de vendas, conversão do funil CRM, Curva ABC, evolução mensal e DRE simplificada.
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="lp-showcase-panel" id="lpPanelFinanceiro" role="tabpanel" aria-labelledby="lpTabFinanceiro" hidden>
+            <figure class="lp-showcase-figure">
+              <div class="lp-showcase-frame">
+                <img
+                  src="assets/img/demo-financeiro-caixa.png"
+                  alt="Financeiro, contas a pagar, contas a receber e fluxo de caixa consolidado no Leadry"
+                  width="1903"
+                  height="867"
+                  loading="lazy"
+                  class="lp-showcase-img"
+                >
+              </div>
+              <figcaption class="lp-showcase-caption">
+                Controle de contas a pagar, contas a receber e saldo consolidado por conta/caixa em tempo real.
+              </figcaption>
+            </figure>
+          </div>
         </div>
       </div>
     </section>
@@ -469,9 +681,73 @@
     </section>
 
     <!-- ======================================================================
+         PERGUNTAS FREQUENTES (FAQ)
+         ====================================================================== -->
+    <section class="lp-section" id="faq">
+      <div class="lp-container">
+        <div class="lp-section-header">
+          <span class="lp-pill"><span class="lp-pill-dot"></span>Perguntas frequentes</span>
+          <h2>Tire suas principais dúvidas sobre o Leadry</h2>
+          <p>Respostas diretas sobre funcionamento, WhatsApp, estoque automático, planos, notas fiscais e segurança LGPD.</p>
+        </div>
+
+        <div class="lp-faq-list">
+          <details class="lp-faq-item" open>
+            <summary>O que é o Leadry e para quais empresas ele é indicado?</summary>
+            <div class="lp-faq-answer">
+              <p>O <strong>Leadry</strong> é uma plataforma SaaS brasileira que reúne <strong>CRM Kanban</strong>, emissão de orçamentos e pedidos em PDF, estoque transacional automático, financeiro com fluxo de caixa, extensão para WhatsApp Web e pós-venda NPS. Foi projetado para empresas de vendas consultivas, operações sob encomenda e comércio, como móveis planejados, marcenarias, vidraçarias, marmorarias, lojas de revestimentos, distribuidoras, oficinas e prestadores de serviço.</p>
+            </div>
+          </details>
+
+          <details class="lp-faq-item">
+            <summary>Preciso pagar taxa por mensagem ou contratar API oficial do WhatsApp?</summary>
+            <div class="lp-faq-answer">
+              <p>Não. O Leadry não cobra taxa por mensagem no WhatsApp. Cada vendedor continua usando o próprio WhatsApp Web e pode utilizar a extensão oficial <strong>Leadry CRM — WhatsApp Sync</strong> (disponível na Chrome Web Store) para cadastrar contatos em 1 clique e sincronizar conversas sob demanda na Linha do Tempo 360° do cliente.</p>
+            </div>
+          </details>
+
+          <details class="lp-faq-item">
+            <summary>Como funciona a baixa automática de estoque ao aprovar um orçamento?</summary>
+            <div class="lp-faq-answer">
+              <p>Ao aprovar um orçamento em 1 clique no Leadry, o sistema utiliza controle de estoque transacional (ACID) para baixar automaticamente os itens do pedido, lançar as parcelas no contas a receber do financeiro, calcular a comissão do vendedor e mover o card do cliente no funil Kanban. Se um pedido for cancelado, o estoque é estornado com segurança.</p>
+            </div>
+          </details>
+
+          <details class="lp-faq-item">
+            <summary>Quanto custa o Leadry e quais são os limites de cada plano?</summary>
+            <div class="lp-faq-answer">
+              <p>O Leadry oferece três planos mensais transparentes: <strong>Plano Básico por R$ 89,90/mês</strong> (até 2 usuários ativos e 300 produtos ativos), <strong>Plano Profissional por R$ 179,90/mês</strong> (até 6 usuários ativos e 2.000 produtos ativos, incluindo financeiro completo, extensão WhatsApp Web, comissões, agenda e pós-venda NPS) e <strong>Plano Enterprise por R$ 315,99/mês</strong> (usuários e produtos ilimitados, implantação assistida, treinamento ao vivo e suporte prioritário).</p>
+            </div>
+          </details>
+
+          <details class="lp-faq-item">
+            <summary>O Leadry funciona no celular e permite importar planilhas existentes?</summary>
+            <div class="lp-faq-answer">
+              <p>Sim. O Leadry é 100% online e funciona tanto no computador quanto no celular, sem instalação local. Além disso, todos os planos permitem importar cadastros de clientes e produtos rapidamente via planilhas Excel ou CSV.</p>
+            </div>
+          </details>
+
+          <details class="lp-faq-item">
+            <summary>O Leadry emite nota fiscal (NF-e / NFC-e)?</summary>
+            <div class="lp-faq-answer">
+              <p>O foco do Leadry é a gestão comercial e operacional completa (CRM, orçamentos em PDF, pedidos, romaneio, estoque, financeiro, fluxo de caixa, Curva ABC e DRE simplificada). A emissão de obrigações fiscais oficiais (NF-e, NFC-e, NFS-e) e a escrituração contábil permanecem sob responsabilidade da empresa contratante e de sua contabilidade.</p>
+            </div>
+          </details>
+
+          <details class="lp-faq-item">
+            <summary>Como funciona a segurança dos dados e a adequação à LGPD?</summary>
+            <div class="lp-faq-answer">
+              <p>O Leadry opera em arquitetura SaaS Multi-Tenant com isolamento lógico estrito dos dados por empresa, criptografia HTTPS/TLS e senhas protegidas por hash seguro. Para atendimento à LGPD, administradores contam com ferramentas nativas para exportar os dados de um titular em JSON e anonimizar dados pessoais preservando a integridade histórica dos pedidos.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
          DEMONSTRAÇÃO & FORMULÁRIO DE CONTATO COMERCIAL
          ====================================================================== -->
-    <section class="lp-section" id="demonstracao">
+    <section class="lp-section lp-section-white" id="demonstracao">
       <div class="lp-container lp-demo-grid">
         <div class="lp-demo-info">
           <span class="lp-pill"><span class="lp-pill-dot"></span>Demonstração ao vivo</span>
@@ -511,7 +787,12 @@
 
           <div id="lpFormFeedback" class="lp-feedback" role="alert"></div>
 
-          <form id="formLeadComercial" onsubmit="enviarLeadComercial(event)">
+          <form
+            id="formLeadComercial"
+            onsubmit="enviarLeadComercial(event)"
+            toolname="agendar_demonstracao_leadry"
+            tooldescription="Envia uma solicitação comercial para agendar uma demonstração ao vivo do Leadry CRM com nome, empresa, WhatsApp, e-mail, segmento e plano de interesse."
+          >
             <!-- Campo honeypot invisível anti-spam -->
             <input type="text" name="website" id="leadWebsite" class="lp-hp" tabindex="-1" autocomplete="off">
 
@@ -602,7 +883,8 @@
           <ul>
             <li><a href="#segmentos">Segmentos Atendidos</a></li>
             <li><a href="#funcionalidades">Funcionalidades</a></li>
-            <li><a href="#planos">Planos</a></li>
+            <li><a href="#planos">Planos e Preços</a></li>
+            <li><a href="#faq">Perguntas Frequentes</a></li>
             <li><a href="#demonstracao">Agendar Demonstração</a></li>
             <li><a href="https://app.leadry.com.br/login.html">Área do Cliente (Entrar)</a></li>
           </ul>
@@ -613,8 +895,9 @@
           <ul>
             <li><a href="https://wa.me/5516996189596?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Leadry." target="_blank" rel="noopener noreferrer" data-wpp-msg="Olá! Vim pelo site do Leadry.">WhatsApp: (16) 99618-9596</a></li>
             <li><a href="mailto:contato@leadry.com.br">contato@leadry.com.br</a></li>
-            <li><a href="termos.html">Termos de Uso</a></li>
-            <li><a href="privacidade.html">Política de Privacidade (LGPD)</a></li>
+            <li><a href="https://www.instagram.com/leadry_crm/" target="_blank" rel="noopener noreferrer">Instagram: @leadry_crm</a></li>
+            <li><a href="termos.html" rel="terms-of-service">Termos de Uso</a></li>
+            <li><a href="privacidade.html" rel="privacy-policy">Política de Privacidade (LGPD)</a></li>
           </ul>
         </div>
       </div>
@@ -666,55 +949,29 @@
       });
     }
 
-    // Abas interativas das telas reais do sistema
+    // Abas interativas das telas reais do sistema (todos os painéis permanecem no HTML para acessibilidade e crawlers)
     (function inicializarVitrineTelas() {
       const tabs = Array.from(document.querySelectorAll('[data-showcase-tab]'));
-      const img = document.getElementById('lpShowcaseImg');
-      const caption = document.getElementById('lpShowcaseCaption');
-      const panel = document.getElementById('lpShowcasePanel');
-      if (!tabs.length || !img || !caption) return;
+      if (!tabs.length) return;
 
-      tabs.forEach(tab => {
-        const src = tab.getAttribute('data-image');
-        if (src) {
-          const pre = new Image();
-          pre.src = src;
-        }
-      });
-
-      let timer = null;
       function ativarAba(alvo) {
-        const novoSrc = alvo.getAttribute('data-image');
-        const novoAlt = alvo.getAttribute('data-alt') || '';
-        const novaLegenda = alvo.getAttribute('data-caption') || '';
-        const novaLargura = alvo.getAttribute('data-width');
-        const novaAltura = alvo.getAttribute('data-height');
-
+        const panelId = alvo.getAttribute('data-showcase-tab');
         tabs.forEach(t => {
           const ativo = t === alvo;
+          const id = t.getAttribute('data-showcase-tab');
+          const panel = id ? document.getElementById(id) : null;
           t.classList.toggle('active', ativo);
           t.setAttribute('aria-selected', ativo ? 'true' : 'false');
           t.setAttribute('tabindex', ativo ? '0' : '-1');
+          if (panel) {
+            panel.classList.toggle('active', ativo);
+            panel.hidden = !ativo;
+          }
         });
-
-        if (panel && alvo.id) panel.setAttribute('aria-labelledby', alvo.id);
-        if (img.getAttribute('src') === novoSrc) return;
-
-        if (timer) clearTimeout(timer);
-        img.classList.add('is-switching');
-        caption.classList.add('is-switching');
-
-        timer = setTimeout(() => {
-          img.setAttribute('src', novoSrc);
-          img.setAttribute('alt', novoAlt);
-          if (novaLargura) img.setAttribute('width', novaLargura);
-          if (novaAltura) img.setAttribute('height', novaAltura);
-          caption.textContent = novaLegenda;
-          requestAnimationFrame(() => {
-            img.classList.remove('is-switching');
-            caption.classList.remove('is-switching');
-          });
-        }, 150);
+        if (panelId) {
+          const ativoPanel = document.getElementById(panelId);
+          if (ativoPanel) ativoPanel.hidden = false;
+        }
       }
 
       tabs.forEach((tab, idx) => {
@@ -732,6 +989,56 @@
           }
         });
       });
+    })();
+
+    // Registro opcional de ferramentas WebMCP para agentes no navegador (feature detection segura)
+    (function registrarFerramentasWebMCP() {
+      if (!navigator.modelContext || typeof navigator.modelContext.registerTool !== 'function') return;
+
+      try {
+        navigator.modelContext.registerTool({
+          name: 'obter_planos_leadry',
+          description: 'Retorna os planos comerciais, preços mensais em BRL, limites de usuários/produtos e canais oficiais de contato do Leadry CRM.',
+          inputSchema: { type: 'object', properties: {} },
+          execute: async () => ({
+            produto: 'Leadry',
+            site: 'https://www.leadry.com.br/',
+            moeda: 'BRL',
+            planos: [
+              { nome: 'Plano Básico', preco_mensal: 89.90, usuarios: 'Até 2 usuários ativos', produtos: 'Até 300 produtos ativos' },
+              { nome: 'Plano Profissional', preco_mensal: 179.90, destaque: true, usuarios: 'Até 6 usuários ativos', produtos: 'Até 2.000 produtos ativos' },
+              { nome: 'Plano Enterprise', preco_mensal: 315.99, usuarios: 'Ilimitados', produtos: 'Ilimitados' }
+            ],
+            contato: {
+              whatsapp: '+55-16-99618-9596',
+              email: 'contato@leadry.com.br',
+              instagram: 'https://www.instagram.com/leadry_crm/'
+            }
+          })
+        });
+
+        navigator.modelContext.registerTool({
+          name: 'selecionar_plano_demonstracao',
+          description: 'Seleciona o plano de interesse no formulário de agendamento de demonstração do Leadry e rola a página até a seção de contato.',
+          inputSchema: {
+            type: 'object',
+            properties: {
+              plano: {
+                type: 'string',
+                enum: ['Demonstração Gratuita', 'Plano Básico', 'Plano Profissional', 'Plano Enterprise'],
+                description: 'Plano ou tipo de demonstração desejado'
+              }
+            },
+            required: ['plano']
+          },
+          execute: async ({ plano }) => {
+            selecionarPlanoDemo(plano || 'Demonstração Gratuita');
+            return { selecionado: plano || 'Demonstração Gratuita', secao: '#demonstracao' };
+          }
+        });
+      } catch (_) {
+        // Ignora silenciosamente se a API experimental mudar de assinatura
+      }
     })();
 
     // Pré-seleciona plano e rola para o formulário de demonstração

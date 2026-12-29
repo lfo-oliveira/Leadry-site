@@ -1,4 +1,55 @@
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /api/
+Disallow: /config/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+Disallow: /config/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /config/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /config/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /config/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+Disallow: /config/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /config/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /config/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /config/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /config/
+
+User-agent: Applebot-Extended
 Allow: /
 Disallow: /api/
 Disallow: /config/
