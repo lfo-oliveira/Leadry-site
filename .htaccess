@@ -14,6 +14,11 @@ DirectoryIndex index.html
     AddDefaultCharset UTF-8
 </Files>
 
+<Files "server-card.json">
+    ForceType application/json
+    AddDefaultCharset UTF-8
+</Files>
+
 # Compressão Gzip (mod_deflate)
 <IfModule mod_deflate.c>
     AddOutputFilterByType DEFLATE text/html text/plain text/markdown text/xml text/css
@@ -42,11 +47,16 @@ DirectoryIndex index.html
     <FilesMatch "\.html$">
         Header set Cache-Control "public, max-age=300, must-revalidate"
         Header add Link '<https://www.leadry.com.br/llms.txt>; rel="alternate"; type="text/markdown"; title="Leadry LLMs Summary"'
+        Header add Link '<https://www.leadry.com.br/.well-known/mcp/server-card.json>; rel="describedby"; type="application/json"; title="Leadry MCP Server Card"'
         Header append Vary "Accept"
     </FilesMatch>
     <Files "llms.txt">
         Header set Cache-Control "public, max-age=3600, must-revalidate"
         Header append Vary "Accept"
+    </Files>
+    <Files "server-card.json">
+        Header set Access-Control-Allow-Origin "*"
+        Header set Cache-Control "public, max-age=3600, must-revalidate"
     </Files>
     <FilesMatch "\.php$">
         Header set Cache-Control "no-cache, must-revalidate"
@@ -73,6 +83,13 @@ DirectoryIndex index.html
     # Redireciona /index.html para /
     RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
     RewriteRule ^index\.html$ https://www.leadry.com.br/ [R=301,L]
+
+    # Endpoint público MCP (Streamable HTTP JSON-RPC 2.0)
+    RewriteRule ^mcp/?$ api/mcp.php [L,QSA]
+
+    # Aliases amigáveis para páginas institucionais (PT/EN)
+    RewriteRule ^(sobre|about)/?$ sobre.html [L]
+    RewriteRule ^(contato|contact)/?$ contato.html [L]
 
     # Serve versão Markdown (llms.txt) quando um agente envia Accept: text/markdown na página inicial
     RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
